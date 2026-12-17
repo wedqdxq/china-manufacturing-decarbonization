@@ -1,0 +1,9 @@
+{
+  "expected_fits": 54,
+  "recorded_fits": 54,
+  "successful_fits": 54,
+  "baseline_steps": 24,
+  "matching_invariants_passed": true,
+  "matching": "max-cardinality one-to-one, minimum total date distance",
+  "all_baseline_qa_passed": true
+}

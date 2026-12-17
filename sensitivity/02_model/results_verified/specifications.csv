@@ -1,0 +1,9 @@
+"spec","alpha","iis","trend","energy"
+"baseline",0.05,FALSE,TRUE,TRUE
+"alpha_0001",0.001,FALSE,TRUE,TRUE
+"alpha_001",0.01,FALSE,TRUE,TRUE
+"alpha_010",0.1,FALSE,TRUE,TRUE
+"with_iis",0.05,TRUE,TRUE,TRUE
+"no_province_trend",0.05,FALSE,FALSE,TRUE
+"no_energy_intensity",0.05,FALSE,TRUE,FALSE
+"no_gdp_squared",0.05,FALSE,TRUE,TRUE

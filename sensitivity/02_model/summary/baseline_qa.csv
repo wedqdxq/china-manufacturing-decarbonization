@@ -1,0 +1,4 @@
+﻿region,negative_steps_equal,negative_steps,all_step_keys_equal,all_steps,max_all_step_coefficient_difference,max_coefficient_difference,fitted_keys_equal,max_fitted_difference
+central,True,5,True,10,0.0,0.0,True,0.0
+east,True,8,True,15,0.0,0.0,True,0.0
+west,True,11,True,19,0.0,0.0,True,0.0

@@ -1,0 +1,83 @@
+NEW ANALYSIS 31 east leave_one_out excluded: 浙江省 
+Start: 2026-11-27 20:25:21 
+log_emission_intensity ~ log_gdp_per_capita + log_population + 
+    log_industry_structure + log_energy_structure + log_energy_intensity + 
+    log_total_gdp_squared + province:trend
+<environment: 0x000001e42e559b30>
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 1 of 11:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 2 of 11:
+19 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 3 of 11:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 4 of 11:
+18 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 5 of 11:
+18 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 6 of 11:
+19 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 7 of 11:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 8 of 11:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 9 of 11:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 10 of 11:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 11 of 11:
+19 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+
+GETS of union of retained UIS1.fesis variables... 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+7 path(s) to search
+Searching: 1 2 3 4 5 6 7 
+
+GETS of union of ALL retained variables...
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+End: 2026-11-27 20:25:25 elapsed: 3.7400000000000091 status: success 

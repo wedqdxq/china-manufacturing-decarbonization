@@ -1,0 +1,43 @@
+{
+  "python": "3.12.14",
+  "implementation": "standard library; deterministic; no random sampling",
+  "design": "DESIGN.md",
+  "window_sign": "policy year minus break year, inclusive",
+  "scope": "new matching sensitivity conditional on frozen detected breaks and frozen policy scores; not new causal estimates",
+  "input_sha256": {
+    "breaks.csv": "64c66e49e7373dbbb0dfd5268af5a78694029bdf48c8443ad665b07576ced5e3",
+    "ets_eligibility.csv": "b3df007d49ef97f2c1767001b09a5d22de02a2fce4328d05341b06805d0ae405",
+    "events.csv": "2e63122e827a7ed07d4c319e5889b1a51ef33aaaa0843479a70ea5e8031078d2",
+    "historical.csv": "f2f723fb1204fac9e0e540902755c324bdeea42f306909c06c0d2d0cfa57e5a7"
+  },
+  "code_sha256": {
+    "run_matching_sensitivity.py": "82575ad7a539dbba0e25d6f003c798f0fb61ffd24b08fb189ba5cea72a4a7675",
+    "matching_core.py": "5cc5a7d02969c6d58ec107b4f70c79fddbf239217da43628107eab02d4f1ac9e",
+    "DESIGN.md": "743b18ef0413a5c9a0c21d6f26d6d5d81d0578e54c9b9945b74c4fd1a7e65ffd"
+  },
+  "output_sha256": {
+    "scenario_summary.csv": "4867d32c5dced3e0c5891ae460871c1db6c869672f68d8768702e11d0a7372cb",
+    "episode_comparison.csv": "8594ef1194630b89fc1fa6107c0fd6377a5385e4e0dcdde3962a88f1f9442b7a",
+    "allocated_events.csv": "2f73ad39c202cb4a62cfd9f9ba82a1099fd1e1ec219986b858ff90ca3a4af297",
+    "tool_allocation_summary.csv": "734e834f83a61dd3ca4415bbc6bb477b7c69427dacf77ffa77c2fa1754606377",
+    "cooccurrence_pairs.csv": "ac89d35842328c1371599c856e2e8567ff83ea63318b4eedbb106ce1e73c4931",
+    "candidate_decisions.csv": "8eb69b3d1e19114695b74dde355ca7a499edb068c0d69aa938b6f91a21a5b967",
+    "historical_denominator_comparison.csv": "ed124de21744a7859c5372d8fd58715139ef055ef181b8407f38321c175bac86",
+    "ETS_scope_comparison.csv": "d01aa751111bcfbce0e96e72429e0e75d58d51d1cdd2ba90e2c926f569668470"
+  },
+  "checks": {
+    "frozen_events": 1004,
+    "frozen_breaks": 24,
+    "baseline_membership_equals_historical": false,
+    "baseline_scope_difference": "Jiangsu 2015 ETS matched to 2017 break excluded by the uniform operational ETS scope criterion; historical row unchanged",
+    "baseline_rows": 118,
+    "baseline_breaks": 22,
+    "all_nested_windows_pass": true,
+    "scenarios": 10,
+    "all_matched_allocations_close": true,
+    "historical_denominator_changed_rows": 22,
+    "historical_denominator_max_change_pp": 5.467247725264498,
+    "all_ETS_candidate_years_adjudicated": true,
+    "eligibility_status_IM2017": "unresolved, bracketed by E0/E1; score unchanged"
+  }
+}

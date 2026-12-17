@@ -1,0 +1,205 @@
+NEW ANALYSIS 36 west with_iis excluded:  
+Start: 2026-11-27 20:25:59 
+log_emission_intensity ~ log_gdp_per_capita + log_population + 
+    log_industry_structure + log_energy_structure + log_energy_intensity + 
+    log_total_gdp_squared + province:trend
+<environment: 0x000001e42e559b30>
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 1 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 2 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 3 of 15:
+16 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 4 of 15:
+19 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 5 of 15:
+3 path(s) to search
+Searching: 1 2 3 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 6 of 15:
+18 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 7 of 15:
+19 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 8 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 9 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 10 of 15:
+15 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 11 of 15:
+13 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 12 of 15:
+13 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 13 of 15:
+3 path(s) to search
+Searching: 1 2 3 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 14 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 15 of 15:
+19 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+
+GETS of union of retained IIS variables... 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+7 path(s) to search
+Searching: 1 2 3 4 5 6 7 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 1 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 2 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 3 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 4 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 5 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 6 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 7 of 15:
+19 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 8 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 9 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 10 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 11 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 12 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 13 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 14 of 15:
+20 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 15 of 15:
+6 path(s) to search
+Searching: 1 2 3 4 5 6 
+
+GETS of union of retained UIS1.fesis variables... 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+2 path(s) to search
+Searching: 1 2 
+
+GETS of union of ALL retained variables...
+regressor-matrix is column rank deficient, so dropping 4 regressors
+
+2 path(s) to search
+Searching: 1 2 
+End: 2026-11-27 20:26:15 elapsed: 15.389999999999986 status: success 

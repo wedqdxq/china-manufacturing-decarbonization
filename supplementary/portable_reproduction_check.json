@@ -1,0 +1,42 @@
+{
+  "scope": "New descriptive SI summaries and nine policy-frequency/stringency panels only; not full classification, scoring or causal effect estimation.",
+  "python": "3.12.14",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "pillow": "13.0.0"
+  },
+  "input_sha256": {
+    "province_tool_metrics.csv": "157f7bcca8847a8dba374d5bc2980f31b5383deca9dde9b0d18b0e5361a49650",
+    "annual_stringency.csv": "a223c0cd4ccece64516deb4dcc5421a57ec8fd415af6d82d4d5f2e456185ee0b",
+    "plot_points.csv": "393db80c5df20da80974fc68856af4b345d0525ba749dd87d91294213da78d65",
+    "breaks_verified.csv": "06848ee6ca7295960d6c8dddec86a48dd0a081cc4a0618154856f433fdede9d5"
+  },
+  "verified_annual_rows": 3610,
+  "verified_province_tool_pairs": 420,
+  "observed_stringency_pairs": 377,
+  "dated_main_occurrences": 9183,
+  "maximum_recomputed_stringency_difference": 4.440892098500626e-16,
+  "summary_comparison_max_abs_difference": {
+    "summary_by_tool_and_group.csv": 7.105427357601002e-15,
+    "baseline_options.csv": 3.552713678800501e-15
+  },
+  "unmatched_breaks": [
+    {
+      "province": "海南",
+      "break_year": 2013,
+      "signed_change_percent": -13.2149558410068,
+      "reduction_magnitude_percent": 13.2149558410068,
+      "retained_matched": false
+    },
+    {
+      "province": "内蒙古",
+      "break_year": 2017,
+      "signed_change_percent": -25.3560594629121,
+      "reduction_magnitude_percent": 25.3560594629121,
+      "retained_matched": false
+    }
+  ]
+}

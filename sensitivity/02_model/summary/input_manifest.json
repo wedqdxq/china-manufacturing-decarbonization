@@ -1,0 +1,52 @@
+[
+  {
+    "file": "inputs\\central.csv",
+    "sha256": "8dcc153fff8c891217203d0bf38be1f94f98f7334371fb3e11952333391cf823",
+    "bytes": 19643
+  },
+  {
+    "file": "inputs\\east.csv",
+    "sha256": "1f7b3eee7b2a33acd3ded2f333a9dd423f0f37dfeed86b851cfb8bb2a6443fbd",
+    "bytes": 35938
+  },
+  {
+    "file": "inputs\\province_levels.csv",
+    "sha256": "31a5306faa1f8025fab2393c95150ce5c545a9087b3a112866912af3a29132f1",
+    "bytes": 770
+  },
+  {
+    "file": "inputs\\west.csv",
+    "sha256": "51580a2e0835416e2fd32c10f2cb47065d9a771fb9026748f978c3e7773a24d5",
+    "bytes": 43350
+  },
+  {
+    "file": "historical_baseline\\central_fitted.csv",
+    "sha256": "e75000594efeedc8afe5555652684c2e42f493e7fa07e8b53c0fef41e0fdb488",
+    "bytes": 9027
+  },
+  {
+    "file": "historical_baseline\\central_steps.csv",
+    "sha256": "76d028e8e3ed013c209dd75f32dd88868e1730a6114b73fb4484f9c0059ec110",
+    "bytes": 1635
+  },
+  {
+    "file": "historical_baseline\\east_fitted.csv",
+    "sha256": "c09c2a29085376875b5561f84683a8516037cc9a0b6f4e78ea96fc42014fea21",
+    "bytes": 15704
+  },
+  {
+    "file": "historical_baseline\\east_steps.csv",
+    "sha256": "62a1dfb3aab1dbf3b8c0760741ecc6e1aa183bb879c2cfff4e21ab6dc12d8e01",
+    "bytes": 2358
+  },
+  {
+    "file": "historical_baseline\\west_fitted.csv",
+    "sha256": "ead4b8fa713533a1cd7a7f9738af8f09e87eaa003be434476d4851fe9f28aef3",
+    "bytes": 19798
+  },
+  {
+    "file": "historical_baseline\\west_steps.csv",
+    "sha256": "ee79347a891864ba57d7058e6aaefd993057fa071f42cc37b9aefa5d1de34272",
+    "bytes": 3211
+  }
+]

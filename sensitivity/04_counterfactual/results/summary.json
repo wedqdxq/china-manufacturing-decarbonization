@@ -1,0 +1,33 @@
+{
+  "events": 24,
+  "provinces": 17,
+  "event_path_rows": 167,
+  "multiple_break_provinces": [
+    "内蒙古自治区",
+    "山西省",
+    "新疆维吾尔自治区",
+    "海南省",
+    "青海省"
+  ],
+  "historical_vs_permanent_visible_differences": [
+    {
+      "province": "海南省",
+      "year": 2016
+    },
+    {
+      "province": "青海省",
+      "year": 2017
+    },
+    {
+      "province": "青海省",
+      "year": 2018
+    }
+  ],
+  "invariants": "All 24 event-specific paths equal fitted minus the selected coefficient after onset, and fitted in the pre-break joining year.",
+  "interpretation": "These are different conditional model comparisons, not interchangeable robustness tests or no-policy causal estimates.",
+  "upstream": "https://zenodo.org/records/12773811",
+  "source_sha256": {
+    "saved_coefficients.csv": "70921c8cfeb022bc05dfd2921d14a1af4330dfb7a9edeaece9d8b79ca1addb49",
+    "saved_fitted.csv": "8cfaf5d81ea065f1ab89afb6886641c7a7c153dec169dc348b03da6a9750cb6d"
+  }
+}

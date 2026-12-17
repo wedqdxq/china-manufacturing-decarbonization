@@ -1,0 +1,421 @@
+﻿province,province_en,abbreviation,region,tier,tool,tool_cn,tool_en,frequency,mean_annual_stringency,point_source
+北京,Beijing,BJ,East,Low,RESP,节能目标责任制,Target responsibility,45.0,2.12,archived_Fig3_workbook
+天津,Tianjin,TJ,East,Low,RESP,节能目标责任制,Target responsibility,50.0,1.73,archived_Fig3_workbook
+河北,Hebei,HE,East,High,RESP,节能目标责任制,Target responsibility,36.0,1.74,archived_Fig3_workbook
+山西,Shanxi,SX,Central,High,RESP,节能目标责任制,Target responsibility,55.0,1.77,archived_Fig3_workbook
+内蒙古,Inner Mongolia,IM,West,High,RESP,节能目标责任制,Target responsibility,45.0,1.76,archived_Fig3_workbook
+辽宁,Liaoning,LN,East,Middle,RESP,节能目标责任制,Target responsibility,24.0,1.7,archived_Fig3_workbook
+吉林,Jilin,JL,West,Low,RESP,节能目标责任制,Target responsibility,31.0,1.77,archived_Fig3_workbook
+黑龙江,Heilongjiang,HL,West,Middle,RESP,节能目标责任制,Target responsibility,23.0,1.92,archived_Fig3_workbook
+上海,Shanghai,SH,East,Low,RESP,节能目标责任制,Target responsibility,69.0,1.78,archived_Fig3_workbook
+江苏,Jiangsu,JS,East,Low,RESP,节能目标责任制,Target responsibility,65.0,1.62,archived_Fig3_workbook
+浙江,Zhejiang,ZJ,East,Low,RESP,节能目标责任制,Target responsibility,53.0,1.77,archived_Fig3_workbook
+安徽,Anhui,AH,Central,Middle,RESP,节能目标责任制,Target responsibility,41.0,1.65,archived_Fig3_workbook
+福建,Fujian,FJ,East,Low,RESP,节能目标责任制,Target responsibility,34.0,1.6,archived_Fig3_workbook
+江西,Jiangxi,JX,Central,Middle,RESP,节能目标责任制,Target responsibility,44.0,1.67,archived_Fig3_workbook
+山东,Shandong,SD,East,Low,RESP,节能目标责任制,Target responsibility,82.0,1.83,archived_Fig3_workbook
+河南,Henan,HA,Central,Middle,RESP,节能目标责任制,Target responsibility,67.0,1.73,archived_Fig3_workbook
+湖北,Hubei,HB,Central,Middle,RESP,节能目标责任制,Target responsibility,74.0,1.85,archived_Fig3_workbook
+湖南,Hunan,HN,Central,Middle,RESP,节能目标责任制,Target responsibility,42.0,1.81,archived_Fig3_workbook
+广东,Guangdong,GD,East,Low,RESP,节能目标责任制,Target responsibility,53.0,1.75,archived_Fig3_workbook
+广西,Guangxi,GX,West,High,RESP,节能目标责任制,Target responsibility,42.0,1.89,archived_Fig3_workbook
+海南,Hainan,HI,East,Low,RESP,节能目标责任制,Target responsibility,17.0,1.67,archived_Fig3_workbook
+重庆,Chongqing,CQ,West,Middle,RESP,节能目标责任制,Target responsibility,59.0,1.86,archived_Fig3_workbook
+四川,Sichuan,SC,West,Middle,RESP,节能目标责任制,Target responsibility,48.0,1.89,archived_Fig3_workbook
+贵州,Guizhou,GZ,West,High,RESP,节能目标责任制,Target responsibility,44.0,2.08,archived_Fig3_workbook
+云南,Yunnan,YN,West,High,RESP,节能目标责任制,Target responsibility,44.0,1.68,archived_Fig3_workbook
+陕西,Shaanxi,SN,West,Middle,RESP,节能目标责任制,Target responsibility,69.0,1.88,archived_Fig3_workbook
+甘肃,Gansu,GS,West,High,RESP,节能目标责任制,Target responsibility,49.0,1.66,archived_Fig3_workbook
+青海,Qinghai,QH,West,High,RESP,节能目标责任制,Target responsibility,56.0,1.85,archived_Fig3_workbook
+宁夏,Ningxia,NX,West,High,RESP,节能目标责任制,Target responsibility,67.0,1.72,archived_Fig3_workbook
+新疆,Xinjiang,XJ,West,High,RESP,节能目标责任制,Target responsibility,23.0,1.58,archived_Fig3_workbook
+北京,Beijing,BJ,East,Low,CC,产能控制,Capacity control,49.0,2.56,archived_Fig3_workbook
+天津,Tianjin,TJ,East,Low,CC,产能控制,Capacity control,60.0,2.26,archived_Fig3_workbook
+河北,Hebei,HE,East,High,CC,产能控制,Capacity control,54.0,2.55,archived_Fig3_workbook
+山西,Shanxi,SX,Central,High,CC,产能控制,Capacity control,70.0,2.47,archived_Fig3_workbook
+内蒙古,Inner Mongolia,IM,West,High,CC,产能控制,Capacity control,46.0,2.65,archived_Fig3_workbook
+辽宁,Liaoning,LN,East,Middle,CC,产能控制,Capacity control,27.0,2.65,archived_Fig3_workbook
+吉林,Jilin,JL,West,Low,CC,产能控制,Capacity control,34.0,2.33,archived_Fig3_workbook
+黑龙江,Heilongjiang,HL,West,Middle,CC,产能控制,Capacity control,35.0,2.26,archived_Fig3_workbook
+上海,Shanghai,SH,East,Low,CC,产能控制,Capacity control,84.0,2.53,archived_Fig3_workbook
+江苏,Jiangsu,JS,East,Low,CC,产能控制,Capacity control,61.0,2.3,archived_Fig3_workbook
+浙江,Zhejiang,ZJ,East,Low,CC,产能控制,Capacity control,47.0,2.42,archived_Fig3_workbook
+安徽,Anhui,AH,Central,Middle,CC,产能控制,Capacity control,45.0,2.41,archived_Fig3_workbook
+福建,Fujian,FJ,East,Low,CC,产能控制,Capacity control,49.0,2.66,archived_Fig3_workbook
+江西,Jiangxi,JX,Central,Middle,CC,产能控制,Capacity control,42.0,2.21,archived_Fig3_workbook
+山东,Shandong,SD,East,Low,CC,产能控制,Capacity control,86.0,2.43,archived_Fig3_workbook
+河南,Henan,HA,Central,Middle,CC,产能控制,Capacity control,63.0,2.68,archived_Fig3_workbook
+湖北,Hubei,HB,Central,Middle,CC,产能控制,Capacity control,73.0,2.09,archived_Fig3_workbook
+湖南,Hunan,HN,Central,Middle,CC,产能控制,Capacity control,40.0,2.36,archived_Fig3_workbook
+广东,Guangdong,GD,East,Low,CC,产能控制,Capacity control,57.0,2.38,archived_Fig3_workbook
+广西,Guangxi,GX,West,High,CC,产能控制,Capacity control,42.0,2.4,archived_Fig3_workbook
+海南,Hainan,HI,East,Low,CC,产能控制,Capacity control,19.0,2.33,archived_Fig3_workbook
+重庆,Chongqing,CQ,West,Middle,CC,产能控制,Capacity control,58.0,2.84,archived_Fig3_workbook
+四川,Sichuan,SC,West,Middle,CC,产能控制,Capacity control,42.0,2.67,archived_Fig3_workbook
+贵州,Guizhou,GZ,West,High,CC,产能控制,Capacity control,45.0,2.58,archived_Fig3_workbook
+云南,Yunnan,YN,West,High,CC,产能控制,Capacity control,52.0,2.79,archived_Fig3_workbook
+陕西,Shaanxi,SN,West,Middle,CC,产能控制,Capacity control,75.0,2.39,archived_Fig3_workbook
+甘肃,Gansu,GS,West,High,CC,产能控制,Capacity control,47.0,2.29,archived_Fig3_workbook
+青海,Qinghai,QH,West,High,CC,产能控制,Capacity control,60.0,2.39,archived_Fig3_workbook
+宁夏,Ningxia,NX,West,High,CC,产能控制,Capacity control,73.0,2.56,archived_Fig3_workbook
+新疆,Xinjiang,XJ,West,High,CC,产能控制,Capacity control,25.0,2.15,archived_Fig3_workbook
+北京,Beijing,BJ,East,Low,EP,电价调控,Electricity-price regulation,31.0,2.34,archived_Fig3_workbook
+天津,Tianjin,TJ,East,Low,EP,电价调控,Electricity-price regulation,28.0,1.81,archived_Fig3_workbook
+河北,Hebei,HE,East,High,EP,电价调控,Electricity-price regulation,36.0,2.02,archived_Fig3_workbook
+山西,Shanxi,SX,Central,High,EP,电价调控,Electricity-price regulation,45.0,1.79,archived_Fig3_workbook
+内蒙古,Inner Mongolia,IM,West,High,EP,电价调控,Electricity-price regulation,45.0,1.89,archived_Fig3_workbook
+辽宁,Liaoning,LN,East,Middle,EP,电价调控,Electricity-price regulation,16.0,1.73,archived_Fig3_workbook
+吉林,Jilin,JL,West,Low,EP,电价调控,Electricity-price regulation,20.0,1.72,archived_Fig3_workbook
+黑龙江,Heilongjiang,HL,West,Middle,EP,电价调控,Electricity-price regulation,15.0,1.62,archived_Fig3_workbook
+上海,Shanghai,SH,East,Low,EP,电价调控,Electricity-price regulation,35.0,1.84,archived_Fig3_workbook
+江苏,Jiangsu,JS,East,Low,EP,电价调控,Electricity-price regulation,52.0,1.8,archived_Fig3_workbook
+浙江,Zhejiang,ZJ,East,Low,EP,电价调控,Electricity-price regulation,47.0,1.83,archived_Fig3_workbook
+安徽,Anhui,AH,Central,Middle,EP,电价调控,Electricity-price regulation,26.0,1.73,archived_Fig3_workbook
+福建,Fujian,FJ,East,Low,EP,电价调控,Electricity-price regulation,27.0,2.1,archived_Fig3_workbook
+江西,Jiangxi,JX,Central,Middle,EP,电价调控,Electricity-price regulation,30.0,2.01,archived_Fig3_workbook
+山东,Shandong,SD,East,Low,EP,电价调控,Electricity-price regulation,59.0,1.88,archived_Fig3_workbook
+河南,Henan,HA,Central,Middle,EP,电价调控,Electricity-price regulation,38.0,1.8,archived_Fig3_workbook
+湖北,Hubei,HB,Central,Middle,EP,电价调控,Electricity-price regulation,41.0,1.78,archived_Fig3_workbook
+湖南,Hunan,HN,Central,Middle,EP,电价调控,Electricity-price regulation,27.0,1.57,archived_Fig3_workbook
+广东,Guangdong,GD,East,Low,EP,电价调控,Electricity-price regulation,43.0,1.64,archived_Fig3_workbook
+广西,Guangxi,GX,West,High,EP,电价调控,Electricity-price regulation,32.0,2.13,archived_Fig3_workbook
+海南,Hainan,HI,East,Low,EP,电价调控,Electricity-price regulation,20.0,1.77,archived_Fig3_workbook
+重庆,Chongqing,CQ,West,Middle,EP,电价调控,Electricity-price regulation,30.0,1.93,archived_Fig3_workbook
+四川,Sichuan,SC,West,Middle,EP,电价调控,Electricity-price regulation,28.0,2.12,archived_Fig3_workbook
+贵州,Guizhou,GZ,West,High,EP,电价调控,Electricity-price regulation,33.0,1.7,archived_Fig3_workbook
+云南,Yunnan,YN,West,High,EP,电价调控,Electricity-price regulation,42.0,2.05,archived_Fig3_workbook
+陕西,Shaanxi,SN,West,Middle,EP,电价调控,Electricity-price regulation,48.0,1.73,archived_Fig3_workbook
+甘肃,Gansu,GS,West,High,EP,电价调控,Electricity-price regulation,38.0,1.88,archived_Fig3_workbook
+青海,Qinghai,QH,West,High,EP,电价调控,Electricity-price regulation,43.0,1.78,archived_Fig3_workbook
+宁夏,Ningxia,NX,West,High,EP,电价调控,Electricity-price regulation,58.0,2.34,archived_Fig3_workbook
+新疆,Xinjiang,XJ,West,High,EP,电价调控,Electricity-price regulation,14.0,1.88,archived_Fig3_workbook
+北京,Beijing,BJ,East,Low,FFR,限制化石燃料使用,Fossil-fuel restrictions,11.0,2.88,archived_Fig3_workbook
+天津,Tianjin,TJ,East,Low,FFR,限制化石燃料使用,Fossil-fuel restrictions,14.0,2.17,archived_Fig3_workbook
+河北,Hebei,HE,East,High,FFR,限制化石燃料使用,Fossil-fuel restrictions,7.0,2.25,archived_Fig3_workbook
+山西,Shanxi,SX,Central,High,FFR,限制化石燃料使用,Fossil-fuel restrictions,13.0,2.08,archived_Fig3_workbook
+内蒙古,Inner Mongolia,IM,West,High,FFR,限制化石燃料使用,Fossil-fuel restrictions,20.0,2.23,archived_Fig3_workbook
+辽宁,Liaoning,LN,East,Middle,FFR,限制化石燃料使用,Fossil-fuel restrictions,9.0,2.45,archived_Fig3_workbook
+吉林,Jilin,JL,West,Low,FFR,限制化石燃料使用,Fossil-fuel restrictions,7.0,2.1,archived_Fig3_workbook
+黑龙江,Heilongjiang,HL,West,Middle,FFR,限制化石燃料使用,Fossil-fuel restrictions,5.0,1.88,archived_Fig3_workbook
+上海,Shanghai,SH,East,Low,FFR,限制化石燃料使用,Fossil-fuel restrictions,20.0,2.56,archived_Fig3_workbook
+江苏,Jiangsu,JS,East,Low,FFR,限制化石燃料使用,Fossil-fuel restrictions,13.0,2.53,archived_Fig3_workbook
+浙江,Zhejiang,ZJ,East,Low,FFR,限制化石燃料使用,Fossil-fuel restrictions,11.0,2.81,archived_Fig3_workbook
+安徽,Anhui,AH,Central,Middle,FFR,限制化石燃料使用,Fossil-fuel restrictions,10.0,2.16,archived_Fig3_workbook
+福建,Fujian,FJ,East,Low,FFR,限制化石燃料使用,Fossil-fuel restrictions,11.0,2.71,archived_Fig3_workbook
+江西,Jiangxi,JX,Central,Middle,FFR,限制化石燃料使用,Fossil-fuel restrictions,9.0,2.67,archived_Fig3_workbook
+山东,Shandong,SD,East,Low,FFR,限制化石燃料使用,Fossil-fuel restrictions,18.0,2.1,archived_Fig3_workbook
+河南,Henan,HA,Central,Middle,FFR,限制化石燃料使用,Fossil-fuel restrictions,16.0,2.47,archived_Fig3_workbook
+湖北,Hubei,HB,Central,Middle,FFR,限制化石燃料使用,Fossil-fuel restrictions,15.0,2.62,archived_Fig3_workbook
+湖南,Hunan,HN,Central,Middle,FFR,限制化石燃料使用,Fossil-fuel restrictions,9.0,2.21,archived_Fig3_workbook
+广东,Guangdong,GD,East,Low,FFR,限制化石燃料使用,Fossil-fuel restrictions,15.0,2.25,archived_Fig3_workbook
+广西,Guangxi,GX,West,High,FFR,限制化石燃料使用,Fossil-fuel restrictions,5.0,2.1,archived_Fig3_workbook
+海南,Hainan,HI,East,Low,FFR,限制化石燃料使用,Fossil-fuel restrictions,3.0,3.0,archived_Fig3_workbook
+重庆,Chongqing,CQ,West,Middle,FFR,限制化石燃料使用,Fossil-fuel restrictions,9.0,2.62,archived_Fig3_workbook
+四川,Sichuan,SC,West,Middle,FFR,限制化石燃料使用,Fossil-fuel restrictions,5.0,2.44,archived_Fig3_workbook
+贵州,Guizhou,GZ,West,High,FFR,限制化石燃料使用,Fossil-fuel restrictions,6.0,2.62,archived_Fig3_workbook
+云南,Yunnan,YN,West,High,FFR,限制化石燃料使用,Fossil-fuel restrictions,14.0,2.56,archived_Fig3_workbook
+陕西,Shaanxi,SN,West,Middle,FFR,限制化石燃料使用,Fossil-fuel restrictions,14.0,2.7,archived_Fig3_workbook
+甘肃,Gansu,GS,West,High,FFR,限制化石燃料使用,Fossil-fuel restrictions,7.0,2.7,archived_Fig3_workbook
+青海,Qinghai,QH,West,High,FFR,限制化石燃料使用,Fossil-fuel restrictions,19.0,2.06,archived_Fig3_workbook
+宁夏,Ningxia,NX,West,High,FFR,限制化石燃料使用,Fossil-fuel restrictions,20.0,2.47,archived_Fig3_workbook
+新疆,Xinjiang,XJ,West,High,FFR,限制化石燃料使用,Fossil-fuel restrictions,7.0,2.0,archived_Fig3_workbook
+北京,Beijing,BJ,East,Low,ETS,ETS,Emissions trading,26,2.01,reconstructed_records_rounded_2dp
+天津,Tianjin,TJ,East,Low,ETS,ETS,Emissions trading,31,2.2,reconstructed_records_rounded_2dp
+河北,Hebei,HE,East,High,ETS,ETS,Emissions trading,8,1.71,reconstructed_records_rounded_2dp
+山西,Shanxi,SX,Central,High,ETS,ETS,Emissions trading,13,1.5,reconstructed_records_rounded_2dp
+内蒙古,Inner Mongolia,IM,West,High,ETS,ETS,Emissions trading,10,1.5,reconstructed_records_rounded_2dp
+辽宁,Liaoning,LN,East,Middle,ETS,ETS,Emissions trading,7,1.5,reconstructed_records_rounded_2dp
+吉林,Jilin,JL,West,Low,ETS,ETS,Emissions trading,11,1.5,reconstructed_records_rounded_2dp
+黑龙江,Heilongjiang,HL,West,Middle,ETS,ETS,Emissions trading,9,1.5,reconstructed_records_rounded_2dp
+上海,Shanghai,SH,East,Low,ETS,ETS,Emissions trading,30,2.08,reconstructed_records_rounded_2dp
+江苏,Jiangsu,JS,East,Low,ETS,ETS,Emissions trading,15,1.71,reconstructed_records_rounded_2dp
+浙江,Zhejiang,ZJ,East,Low,ETS,ETS,Emissions trading,15,1.59,reconstructed_records_rounded_2dp
+安徽,Anhui,AH,Central,Middle,ETS,ETS,Emissions trading,8,2.0,reconstructed_records_rounded_2dp
+福建,Fujian,FJ,East,Low,ETS,ETS,Emissions trading,12,1.93,reconstructed_records_rounded_2dp
+江西,Jiangxi,JX,Central,Middle,ETS,ETS,Emissions trading,16,1.57,reconstructed_records_rounded_2dp
+山东,Shandong,SD,East,Low,ETS,ETS,Emissions trading,11,1.5,reconstructed_records_rounded_2dp
+河南,Henan,HA,Central,Middle,ETS,ETS,Emissions trading,14,1.59,reconstructed_records_rounded_2dp
+湖北,Hubei,HB,Central,Middle,ETS,ETS,Emissions trading,33,2.17,reconstructed_records_rounded_2dp
+湖南,Hunan,HN,Central,Middle,ETS,ETS,Emissions trading,13,1.5,reconstructed_records_rounded_2dp
+广东,Guangdong,GD,East,Low,ETS,ETS,Emissions trading,27,2.12,reconstructed_records_rounded_2dp
+广西,Guangxi,GX,West,High,ETS,ETS,Emissions trading,10,1.58,reconstructed_records_rounded_2dp
+海南,Hainan,HI,East,Low,ETS,ETS,Emissions trading,7,1.5,reconstructed_records_rounded_2dp
+重庆,Chongqing,CQ,West,Middle,ETS,ETS,Emissions trading,16,1.92,reconstructed_records_rounded_2dp
+四川,Sichuan,SC,West,Middle,ETS,ETS,Emissions trading,10,1.75,reconstructed_records_rounded_2dp
+贵州,Guizhou,GZ,West,High,ETS,ETS,Emissions trading,12,1.5,reconstructed_records_rounded_2dp
+云南,Yunnan,YN,West,High,ETS,ETS,Emissions trading,6,1.5,reconstructed_records_rounded_2dp
+陕西,Shaanxi,SN,West,Middle,ETS,ETS,Emissions trading,11,1.9,reconstructed_records_rounded_2dp
+甘肃,Gansu,GS,West,High,ETS,ETS,Emissions trading,11,1.5,reconstructed_records_rounded_2dp
+青海,Qinghai,QH,West,High,ETS,ETS,Emissions trading,9,1.5,reconstructed_records_rounded_2dp
+宁夏,Ningxia,NX,West,High,ETS,ETS,Emissions trading,13,1.5,reconstructed_records_rounded_2dp
+新疆,Xinjiang,XJ,West,High,ETS,ETS,Emissions trading,6,1.5,reconstructed_records_rounded_2dp
+北京,Beijing,BJ,East,Low,RE,专项资金_可再生能源,Renewable-energy funds,1.0,1.5,archived_Fig3_workbook
+天津,Tianjin,TJ,East,Low,RE,专项资金_可再生能源,Renewable-energy funds,2.0,2.25,archived_Fig3_workbook
+河北,Hebei,HE,East,High,RE,专项资金_可再生能源,Renewable-energy funds,5.0,2.1,archived_Fig3_workbook
+山西,Shanxi,SX,Central,High,RE,专项资金_可再生能源,Renewable-energy funds,4.0,1.5,archived_Fig3_workbook
+内蒙古,Inner Mongolia,IM,West,High,RE,专项资金_可再生能源,Renewable-energy funds,1.0,1.5,archived_Fig3_workbook
+辽宁,Liaoning,LN,East,Middle,RE,专项资金_可再生能源,Renewable-energy funds,2.0,1.5,archived_Fig3_workbook
+吉林,Jilin,JL,West,Low,RE,专项资金_可再生能源,Renewable-energy funds,1.0,1.5,archived_Fig3_workbook
+黑龙江,Heilongjiang,HL,West,Middle,RE,专项资金_可再生能源,Renewable-energy funds,0,,reconstructed_records_rounded_2dp
+上海,Shanghai,SH,East,Low,RE,专项资金_可再生能源,Renewable-energy funds,24.0,2.31,archived_Fig3_workbook
+江苏,Jiangsu,JS,East,Low,RE,专项资金_可再生能源,Renewable-energy funds,3.0,1.5,archived_Fig3_workbook
+浙江,Zhejiang,ZJ,East,Low,RE,专项资金_可再生能源,Renewable-energy funds,3.0,2.0,archived_Fig3_workbook
+安徽,Anhui,AH,Central,Middle,RE,专项资金_可再生能源,Renewable-energy funds,3.0,2.0,archived_Fig3_workbook
+福建,Fujian,FJ,East,Low,RE,专项资金_可再生能源,Renewable-energy funds,1.0,1.5,archived_Fig3_workbook
+江西,Jiangxi,JX,Central,Middle,RE,专项资金_可再生能源,Renewable-energy funds,3.0,1.5,archived_Fig3_workbook
+山东,Shandong,SD,East,Low,RE,专项资金_可再生能源,Renewable-energy funds,6.0,1.5,archived_Fig3_workbook
+河南,Henan,HA,Central,Middle,RE,专项资金_可再生能源,Renewable-energy funds,2.0,1.5,archived_Fig3_workbook
+湖北,Hubei,HB,Central,Middle,RE,专项资金_可再生能源,Renewable-energy funds,1.0,1.5,archived_Fig3_workbook
+湖南,Hunan,HN,Central,Middle,RE,专项资金_可再生能源,Renewable-energy funds,0,,reconstructed_records_rounded_2dp
+广东,Guangdong,GD,East,Low,RE,专项资金_可再生能源,Renewable-energy funds,3.0,3.0,archived_Fig3_workbook
+广西,Guangxi,GX,West,High,RE,专项资金_可再生能源,Renewable-energy funds,2.0,1.5,archived_Fig3_workbook
+海南,Hainan,HI,East,Low,RE,专项资金_可再生能源,Renewable-energy funds,0,,reconstructed_records_rounded_2dp
+重庆,Chongqing,CQ,West,Middle,RE,专项资金_可再生能源,Renewable-energy funds,0,,reconstructed_records_rounded_2dp
+四川,Sichuan,SC,West,Middle,RE,专项资金_可再生能源,Renewable-energy funds,0,,reconstructed_records_rounded_2dp
+贵州,Guizhou,GZ,West,High,RE,专项资金_可再生能源,Renewable-energy funds,1.0,1.5,archived_Fig3_workbook
+云南,Yunnan,YN,West,High,RE,专项资金_可再生能源,Renewable-energy funds,1.0,3.0,archived_Fig3_workbook
+陕西,Shaanxi,SN,West,Middle,RE,专项资金_可再生能源,Renewable-energy funds,4.0,1.75,archived_Fig3_workbook
+甘肃,Gansu,GS,West,High,RE,专项资金_可再生能源,Renewable-energy funds,2.0,1.5,archived_Fig3_workbook
+青海,Qinghai,QH,West,High,RE,专项资金_可再生能源,Renewable-energy funds,2.0,1.5,archived_Fig3_workbook
+宁夏,Ningxia,NX,West,High,RE,专项资金_可再生能源,Renewable-energy funds,2.0,1.5,archived_Fig3_workbook
+新疆,Xinjiang,XJ,West,High,RE,专项资金_可再生能源,Renewable-energy funds,1.0,1.5,archived_Fig3_workbook
+北京,Beijing,BJ,East,Low,ECF,专项资金_节能,Energy-conservation funds,27.0,2.04,archived_Fig3_workbook
+天津,Tianjin,TJ,East,Low,ECF,专项资金_节能,Energy-conservation funds,35.0,2.3,archived_Fig3_workbook
+河北,Hebei,HE,East,High,ECF,专项资金_节能,Energy-conservation funds,25.0,1.88,archived_Fig3_workbook
+山西,Shanxi,SX,Central,High,ECF,专项资金_节能,Energy-conservation funds,18.0,1.65,archived_Fig3_workbook
+内蒙古,Inner Mongolia,IM,West,High,ECF,专项资金_节能,Energy-conservation funds,21.0,2.03,archived_Fig3_workbook
+辽宁,Liaoning,LN,East,Middle,ECF,专项资金_节能,Energy-conservation funds,14.0,1.67,archived_Fig3_workbook
+吉林,Jilin,JL,West,Low,ECF,专项资金_节能,Energy-conservation funds,11.0,1.68,archived_Fig3_workbook
+黑龙江,Heilongjiang,HL,West,Middle,ECF,专项资金_节能,Energy-conservation funds,16.0,2.17,archived_Fig3_workbook
+上海,Shanghai,SH,East,Low,ECF,专项资金_节能,Energy-conservation funds,105.0,2.58,archived_Fig3_workbook
+江苏,Jiangsu,JS,East,Low,ECF,专项资金_节能,Energy-conservation funds,21.0,1.62,archived_Fig3_workbook
+浙江,Zhejiang,ZJ,East,Low,ECF,专项资金_节能,Energy-conservation funds,22.0,2.17,archived_Fig3_workbook
+安徽,Anhui,AH,Central,Middle,ECF,专项资金_节能,Energy-conservation funds,17.0,1.93,archived_Fig3_workbook
+福建,Fujian,FJ,East,Low,ECF,专项资金_节能,Energy-conservation funds,22.0,2.1,archived_Fig3_workbook
+江西,Jiangxi,JX,Central,Middle,ECF,专项资金_节能,Energy-conservation funds,27.0,1.91,archived_Fig3_workbook
+山东,Shandong,SD,East,Low,ECF,专项资金_节能,Energy-conservation funds,31.0,2.33,archived_Fig3_workbook
+河南,Henan,HA,Central,Middle,ECF,专项资金_节能,Energy-conservation funds,24.0,1.9,archived_Fig3_workbook
+湖北,Hubei,HB,Central,Middle,ECF,专项资金_节能,Energy-conservation funds,17.0,1.62,archived_Fig3_workbook
+湖南,Hunan,HN,Central,Middle,ECF,专项资金_节能,Energy-conservation funds,19.0,1.96,archived_Fig3_workbook
+广东,Guangdong,GD,East,Low,ECF,专项资金_节能,Energy-conservation funds,36.0,2.0,archived_Fig3_workbook
+广西,Guangxi,GX,West,High,ECF,专项资金_节能,Energy-conservation funds,11.0,2.16,archived_Fig3_workbook
+海南,Hainan,HI,East,Low,ECF,专项资金_节能,Energy-conservation funds,11.0,2.04,archived_Fig3_workbook
+重庆,Chongqing,CQ,West,Middle,ECF,专项资金_节能,Energy-conservation funds,19.0,1.99,archived_Fig3_workbook
+四川,Sichuan,SC,West,Middle,ECF,专项资金_节能,Energy-conservation funds,21.0,1.92,archived_Fig3_workbook
+贵州,Guizhou,GZ,West,High,ECF,专项资金_节能,Energy-conservation funds,29.0,1.94,archived_Fig3_workbook
+云南,Yunnan,YN,West,High,ECF,专项资金_节能,Energy-conservation funds,24.0,2.21,archived_Fig3_workbook
+陕西,Shaanxi,SN,West,Middle,ECF,专项资金_节能,Energy-conservation funds,29.0,1.91,archived_Fig3_workbook
+甘肃,Gansu,GS,West,High,ECF,专项资金_节能,Energy-conservation funds,13.0,1.61,archived_Fig3_workbook
+青海,Qinghai,QH,West,High,ECF,专项资金_节能,Energy-conservation funds,40.0,2.04,archived_Fig3_workbook
+宁夏,Ningxia,NX,West,High,ECF,专项资金_节能,Energy-conservation funds,20.0,1.96,archived_Fig3_workbook
+新疆,Xinjiang,XJ,West,High,ECF,专项资金_节能,Energy-conservation funds,9.0,1.83,archived_Fig3_workbook
+北京,Beijing,BJ,East,Low,TR,专项资金_技术改造,Technological-retrofit funds,2.0,1.5,archived_Fig3_workbook
+天津,Tianjin,TJ,East,Low,TR,专项资金_技术改造,Technological-retrofit funds,6.0,2.0,archived_Fig3_workbook
+河北,Hebei,HE,East,High,TR,专项资金_技术改造,Technological-retrofit funds,17.0,1.88,archived_Fig3_workbook
+山西,Shanxi,SX,Central,High,TR,专项资金_技术改造,Technological-retrofit funds,9.0,1.65,archived_Fig3_workbook
+内蒙古,Inner Mongolia,IM,West,High,TR,专项资金_技术改造,Technological-retrofit funds,3.0,1.5,archived_Fig3_workbook
+辽宁,Liaoning,LN,East,Middle,TR,专项资金_技术改造,Technological-retrofit funds,2.0,1.5,archived_Fig3_workbook
+吉林,Jilin,JL,West,Low,TR,专项资金_技术改造,Technological-retrofit funds,3.0,1.5,archived_Fig3_workbook
+黑龙江,Heilongjiang,HL,West,Middle,TR,专项资金_技术改造,Technological-retrofit funds,8.0,2.46,archived_Fig3_workbook
+上海,Shanghai,SH,East,Low,TR,专项资金_技术改造,Technological-retrofit funds,9.0,2.62,archived_Fig3_workbook
+江苏,Jiangsu,JS,East,Low,TR,专项资金_技术改造,Technological-retrofit funds,4.0,1.5,archived_Fig3_workbook
+浙江,Zhejiang,ZJ,East,Low,TR,专项资金_技术改造,Technological-retrofit funds,1.0,1.5,archived_Fig3_workbook
+安徽,Anhui,AH,Central,Middle,TR,专项资金_技术改造,Technological-retrofit funds,3.0,1.5,archived_Fig3_workbook
+福建,Fujian,FJ,East,Low,TR,专项资金_技术改造,Technological-retrofit funds,8.0,1.75,archived_Fig3_workbook
+江西,Jiangxi,JX,Central,Middle,TR,专项资金_技术改造,Technological-retrofit funds,4.0,1.8,archived_Fig3_workbook
+山东,Shandong,SD,East,Low,TR,专项资金_技术改造,Technological-retrofit funds,9.0,2.17,archived_Fig3_workbook
+河南,Henan,HA,Central,Middle,TR,专项资金_技术改造,Technological-retrofit funds,5.0,2.0,archived_Fig3_workbook
+湖北,Hubei,HB,Central,Middle,TR,专项资金_技术改造,Technological-retrofit funds,4.0,1.5,archived_Fig3_workbook
+湖南,Hunan,HN,Central,Middle,TR,专项资金_技术改造,Technological-retrofit funds,4.0,1.5,archived_Fig3_workbook
+广东,Guangdong,GD,East,Low,TR,专项资金_技术改造,Technological-retrofit funds,5.0,2.14,archived_Fig3_workbook
+广西,Guangxi,GX,West,High,TR,专项资金_技术改造,Technological-retrofit funds,8.0,1.5,archived_Fig3_workbook
+海南,Hainan,HI,East,Low,TR,专项资金_技术改造,Technological-retrofit funds,4.0,1.5,archived_Fig3_workbook
+重庆,Chongqing,CQ,West,Middle,TR,专项资金_技术改造,Technological-retrofit funds,2.0,1.5,archived_Fig3_workbook
+四川,Sichuan,SC,West,Middle,TR,专项资金_技术改造,Technological-retrofit funds,6.0,1.5,archived_Fig3_workbook
+贵州,Guizhou,GZ,West,High,TR,专项资金_技术改造,Technological-retrofit funds,9.0,1.58,archived_Fig3_workbook
+云南,Yunnan,YN,West,High,TR,专项资金_技术改造,Technological-retrofit funds,6.0,2.55,archived_Fig3_workbook
+陕西,Shaanxi,SN,West,Middle,TR,专项资金_技术改造,Technological-retrofit funds,7.0,2.0,archived_Fig3_workbook
+甘肃,Gansu,GS,West,High,TR,专项资金_技术改造,Technological-retrofit funds,5.0,2.75,archived_Fig3_workbook
+青海,Qinghai,QH,West,High,TR,专项资金_技术改造,Technological-retrofit funds,6.0,1.88,archived_Fig3_workbook
+宁夏,Ningxia,NX,West,High,TR,专项资金_技术改造,Technological-retrofit funds,3.0,2.25,archived_Fig3_workbook
+新疆,Xinjiang,XJ,West,High,TR,专项资金_技术改造,Technological-retrofit funds,3.0,1.5,archived_Fig3_workbook
+北京,Beijing,BJ,East,Low,CP,专项资金_淘汰产能,Capacity-phaseout funds,0,,reconstructed_records_rounded_2dp
+天津,Tianjin,TJ,East,Low,CP,专项资金_淘汰产能,Capacity-phaseout funds,2.0,1.5,archived_Fig3_workbook
+河北,Hebei,HE,East,High,CP,专项资金_淘汰产能,Capacity-phaseout funds,6.0,1.8,archived_Fig3_workbook
+山西,Shanxi,SX,Central,High,CP,专项资金_淘汰产能,Capacity-phaseout funds,0,,reconstructed_records_rounded_2dp
+内蒙古,Inner Mongolia,IM,West,High,CP,专项资金_淘汰产能,Capacity-phaseout funds,2.0,1.5,archived_Fig3_workbook
+辽宁,Liaoning,LN,East,Middle,CP,专项资金_淘汰产能,Capacity-phaseout funds,0,,reconstructed_records_rounded_2dp
+吉林,Jilin,JL,West,Low,CP,专项资金_淘汰产能,Capacity-phaseout funds,1.0,1.5,archived_Fig3_workbook
+黑龙江,Heilongjiang,HL,West,Middle,CP,专项资金_淘汰产能,Capacity-phaseout funds,2.0,2.25,archived_Fig3_workbook
+上海,Shanghai,SH,East,Low,CP,专项资金_淘汰产能,Capacity-phaseout funds,0,,reconstructed_records_rounded_2dp
+江苏,Jiangsu,JS,East,Low,CP,专项资金_淘汰产能,Capacity-phaseout funds,1.0,1.5,archived_Fig3_workbook
+浙江,Zhejiang,ZJ,East,Low,CP,专项资金_淘汰产能,Capacity-phaseout funds,3.0,1.5,archived_Fig3_workbook
+安徽,Anhui,AH,Central,Middle,CP,专项资金_淘汰产能,Capacity-phaseout funds,3.0,1.5,archived_Fig3_workbook
+福建,Fujian,FJ,East,Low,CP,专项资金_淘汰产能,Capacity-phaseout funds,2.0,1.5,archived_Fig3_workbook
+江西,Jiangxi,JX,Central,Middle,CP,专项资金_淘汰产能,Capacity-phaseout funds,1.0,1.5,archived_Fig3_workbook
+山东,Shandong,SD,East,Low,CP,专项资金_淘汰产能,Capacity-phaseout funds,2.0,1.5,archived_Fig3_workbook
+河南,Henan,HA,Central,Middle,CP,专项资金_淘汰产能,Capacity-phaseout funds,0,,reconstructed_records_rounded_2dp
+湖北,Hubei,HB,Central,Middle,CP,专项资金_淘汰产能,Capacity-phaseout funds,2.0,1.5,archived_Fig3_workbook
+湖南,Hunan,HN,Central,Middle,CP,专项资金_淘汰产能,Capacity-phaseout funds,0,,reconstructed_records_rounded_2dp
+广东,Guangdong,GD,East,Low,CP,专项资金_淘汰产能,Capacity-phaseout funds,1.0,1.5,archived_Fig3_workbook
+广西,Guangxi,GX,West,High,CP,专项资金_淘汰产能,Capacity-phaseout funds,1.0,1.5,archived_Fig3_workbook
+海南,Hainan,HI,East,Low,CP,专项资金_淘汰产能,Capacity-phaseout funds,0,,reconstructed_records_rounded_2dp
+重庆,Chongqing,CQ,West,Middle,CP,专项资金_淘汰产能,Capacity-phaseout funds,2.0,1.5,archived_Fig3_workbook
+四川,Sichuan,SC,West,Middle,CP,专项资金_淘汰产能,Capacity-phaseout funds,1.0,1.5,archived_Fig3_workbook
+贵州,Guizhou,GZ,West,High,CP,专项资金_淘汰产能,Capacity-phaseout funds,1.0,1.5,archived_Fig3_workbook
+云南,Yunnan,YN,West,High,CP,专项资金_淘汰产能,Capacity-phaseout funds,3.0,2.5,archived_Fig3_workbook
+陕西,Shaanxi,SN,West,Middle,CP,专项资金_淘汰产能,Capacity-phaseout funds,1.0,1.5,archived_Fig3_workbook
+甘肃,Gansu,GS,West,High,CP,专项资金_淘汰产能,Capacity-phaseout funds,0,,reconstructed_records_rounded_2dp
+青海,Qinghai,QH,West,High,CP,专项资金_淘汰产能,Capacity-phaseout funds,4.0,1.5,archived_Fig3_workbook
+宁夏,Ningxia,NX,West,High,CP,专项资金_淘汰产能,Capacity-phaseout funds,0,,reconstructed_records_rounded_2dp
+新疆,Xinjiang,XJ,West,High,CP,专项资金_淘汰产能,Capacity-phaseout funds,2.0,1.5,archived_Fig3_workbook
+北京,Beijing,BJ,East,Low,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+天津,Tianjin,TJ,East,Low,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+河北,Hebei,HE,East,High,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+山西,Shanxi,SX,Central,High,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+内蒙古,Inner Mongolia,IM,West,High,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+辽宁,Liaoning,LN,East,Middle,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+吉林,Jilin,JL,West,Low,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+黑龙江,Heilongjiang,HL,West,Middle,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+上海,Shanghai,SH,East,Low,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+江苏,Jiangsu,JS,East,Low,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+浙江,Zhejiang,ZJ,East,Low,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+安徽,Anhui,AH,Central,Middle,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+福建,Fujian,FJ,East,Low,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+江西,Jiangxi,JX,Central,Middle,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+山东,Shandong,SD,East,Low,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+河南,Henan,HA,Central,Middle,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,3.0,1.5,archived_Fig3_workbook
+湖北,Hubei,HB,Central,Middle,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+湖南,Hunan,HN,Central,Middle,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+广东,Guangdong,GD,East,Low,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+广西,Guangxi,GX,West,High,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+海南,Hainan,HI,East,Low,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+重庆,Chongqing,CQ,West,Middle,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+四川,Sichuan,SC,West,Middle,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+贵州,Guizhou,GZ,West,High,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+云南,Yunnan,YN,West,High,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+陕西,Shaanxi,SN,West,Middle,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+甘肃,Gansu,GS,West,High,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+青海,Qinghai,QH,West,High,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+宁夏,Ningxia,NX,West,High,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+新疆,Xinjiang,XJ,West,High,GGC,专项资金_控制温室气体,Greenhouse-gas-control funds,0,,reconstructed_records_rounded_2dp
+北京,Beijing,BJ,East,Low,IFS,资金支持_产业,Industry-specific financial support,2.0,1.5,archived_Fig3_workbook
+天津,Tianjin,TJ,East,Low,IFS,资金支持_产业,Industry-specific financial support,3.0,1.11,archived_Fig3_workbook
+河北,Hebei,HE,East,High,IFS,资金支持_产业,Industry-specific financial support,5.0,1.0,archived_Fig3_workbook
+山西,Shanxi,SX,Central,High,IFS,资金支持_产业,Industry-specific financial support,11.0,1.14,archived_Fig3_workbook
+内蒙古,Inner Mongolia,IM,West,High,IFS,资金支持_产业,Industry-specific financial support,3.0,1.0,archived_Fig3_workbook
+辽宁,Liaoning,LN,East,Middle,IFS,资金支持_产业,Industry-specific financial support,4.0,1.67,archived_Fig3_workbook
+吉林,Jilin,JL,West,Low,IFS,资金支持_产业,Industry-specific financial support,6.0,1.6,archived_Fig3_workbook
+黑龙江,Heilongjiang,HL,West,Middle,IFS,资金支持_产业,Industry-specific financial support,1.0,1.1,archived_Fig3_workbook
+上海,Shanghai,SH,East,Low,IFS,资金支持_产业,Industry-specific financial support,8.0,1.3,archived_Fig3_workbook
+江苏,Jiangsu,JS,East,Low,IFS,资金支持_产业,Industry-specific financial support,14.0,1.23,archived_Fig3_workbook
+浙江,Zhejiang,ZJ,East,Low,IFS,资金支持_产业,Industry-specific financial support,9.0,1.0,archived_Fig3_workbook
+安徽,Anhui,AH,Central,Middle,IFS,资金支持_产业,Industry-specific financial support,10.0,1.14,archived_Fig3_workbook
+福建,Fujian,FJ,East,Low,IFS,资金支持_产业,Industry-specific financial support,5.0,1.38,archived_Fig3_workbook
+江西,Jiangxi,JX,Central,Middle,IFS,资金支持_产业,Industry-specific financial support,3.0,1.17,archived_Fig3_workbook
+山东,Shandong,SD,East,Low,IFS,资金支持_产业,Industry-specific financial support,12.0,1.33,archived_Fig3_workbook
+河南,Henan,HA,Central,Middle,IFS,资金支持_产业,Industry-specific financial support,10.0,1.57,archived_Fig3_workbook
+湖北,Hubei,HB,Central,Middle,IFS,资金支持_产业,Industry-specific financial support,5.0,1.09,archived_Fig3_workbook
+湖南,Hunan,HN,Central,Middle,IFS,资金支持_产业,Industry-specific financial support,10.0,1.43,archived_Fig3_workbook
+广东,Guangdong,GD,East,Low,IFS,资金支持_产业,Industry-specific financial support,15.0,1.38,archived_Fig3_workbook
+广西,Guangxi,GX,West,High,IFS,资金支持_产业,Industry-specific financial support,9.0,1.44,archived_Fig3_workbook
+海南,Hainan,HI,East,Low,IFS,资金支持_产业,Industry-specific financial support,3.0,1.0,archived_Fig3_workbook
+重庆,Chongqing,CQ,West,Middle,IFS,资金支持_产业,Industry-specific financial support,7.0,1.17,archived_Fig3_workbook
+四川,Sichuan,SC,West,Middle,IFS,资金支持_产业,Industry-specific financial support,8.0,1.8,archived_Fig3_workbook
+贵州,Guizhou,GZ,West,High,IFS,资金支持_产业,Industry-specific financial support,4.0,1.17,archived_Fig3_workbook
+云南,Yunnan,YN,West,High,IFS,资金支持_产业,Industry-specific financial support,6.0,1.33,archived_Fig3_workbook
+陕西,Shaanxi,SN,West,Middle,IFS,资金支持_产业,Industry-specific financial support,13.0,1.56,archived_Fig3_workbook
+甘肃,Gansu,GS,West,High,IFS,资金支持_产业,Industry-specific financial support,7.0,1.8,archived_Fig3_workbook
+青海,Qinghai,QH,West,High,IFS,资金支持_产业,Industry-specific financial support,8.0,1.12,archived_Fig3_workbook
+宁夏,Ningxia,NX,West,High,IFS,资金支持_产业,Industry-specific financial support,4.0,1.17,archived_Fig3_workbook
+新疆,Xinjiang,XJ,West,High,IFS,资金支持_产业,Industry-specific financial support,2.0,1.14,archived_Fig3_workbook
+北京,Beijing,BJ,East,Low,BFS,资金支持_广泛,Broad financial support,25.0,1.32,archived_Fig3_workbook
+天津,Tianjin,TJ,East,Low,BFS,资金支持_广泛,Broad financial support,40.0,1.25,archived_Fig3_workbook
+河北,Hebei,HE,East,High,BFS,资金支持_广泛,Broad financial support,17.0,1.06,archived_Fig3_workbook
+山西,Shanxi,SX,Central,High,BFS,资金支持_广泛,Broad financial support,37.0,1.43,archived_Fig3_workbook
+内蒙古,Inner Mongolia,IM,West,High,BFS,资金支持_广泛,Broad financial support,25.0,1.56,archived_Fig3_workbook
+辽宁,Liaoning,LN,East,Middle,BFS,资金支持_广泛,Broad financial support,22.0,1.39,archived_Fig3_workbook
+吉林,Jilin,JL,West,Low,BFS,资金支持_广泛,Broad financial support,27.0,1.44,archived_Fig3_workbook
+黑龙江,Heilongjiang,HL,West,Middle,BFS,资金支持_广泛,Broad financial support,16.0,1.39,archived_Fig3_workbook
+上海,Shanghai,SH,East,Low,BFS,资金支持_广泛,Broad financial support,30.0,1.15,archived_Fig3_workbook
+江苏,Jiangsu,JS,East,Low,BFS,资金支持_广泛,Broad financial support,45.0,1.2,archived_Fig3_workbook
+浙江,Zhejiang,ZJ,East,Low,BFS,资金支持_广泛,Broad financial support,31.0,1.12,archived_Fig3_workbook
+安徽,Anhui,AH,Central,Middle,BFS,资金支持_广泛,Broad financial support,33.0,1.21,archived_Fig3_workbook
+福建,Fujian,FJ,East,Low,BFS,资金支持_广泛,Broad financial support,25.0,1.29,archived_Fig3_workbook
+江西,Jiangxi,JX,Central,Middle,BFS,资金支持_广泛,Broad financial support,31.0,1.4,archived_Fig3_workbook
+山东,Shandong,SD,East,Low,BFS,资金支持_广泛,Broad financial support,36.0,1.22,archived_Fig3_workbook
+河南,Henan,HA,Central,Middle,BFS,资金支持_广泛,Broad financial support,45.0,1.37,archived_Fig3_workbook
+湖北,Hubei,HB,Central,Middle,BFS,资金支持_广泛,Broad financial support,46.0,1.27,archived_Fig3_workbook
+湖南,Hunan,HN,Central,Middle,BFS,资金支持_广泛,Broad financial support,31.0,1.18,archived_Fig3_workbook
+广东,Guangdong,GD,East,Low,BFS,资金支持_广泛,Broad financial support,36.0,1.27,archived_Fig3_workbook
+广西,Guangxi,GX,West,High,BFS,资金支持_广泛,Broad financial support,31.0,1.52,archived_Fig3_workbook
+海南,Hainan,HI,East,Low,BFS,资金支持_广泛,Broad financial support,11.0,1.07,archived_Fig3_workbook
+重庆,Chongqing,CQ,West,Middle,BFS,资金支持_广泛,Broad financial support,45.0,1.19,archived_Fig3_workbook
+四川,Sichuan,SC,West,Middle,BFS,资金支持_广泛,Broad financial support,32.0,1.42,archived_Fig3_workbook
+贵州,Guizhou,GZ,West,High,BFS,资金支持_广泛,Broad financial support,14.0,1.36,archived_Fig3_workbook
+云南,Yunnan,YN,West,High,BFS,资金支持_广泛,Broad financial support,20.0,1.46,archived_Fig3_workbook
+陕西,Shaanxi,SN,West,Middle,BFS,资金支持_广泛,Broad financial support,42.0,1.42,archived_Fig3_workbook
+甘肃,Gansu,GS,West,High,BFS,资金支持_广泛,Broad financial support,31.0,1.37,archived_Fig3_workbook
+青海,Qinghai,QH,West,High,BFS,资金支持_广泛,Broad financial support,34.0,1.33,archived_Fig3_workbook
+宁夏,Ningxia,NX,West,High,BFS,资金支持_广泛,Broad financial support,52.0,1.19,archived_Fig3_workbook
+新疆,Xinjiang,XJ,West,High,BFS,资金支持_广泛,Broad financial support,15.0,1.34,archived_Fig3_workbook
+北京,Beijing,BJ,East,Low,GF,绿色金融,Green finance,26.0,1.09,archived_Fig3_workbook
+天津,Tianjin,TJ,East,Low,GF,绿色金融,Green finance,39.0,1.13,archived_Fig3_workbook
+河北,Hebei,HE,East,High,GF,绿色金融,Green finance,37.0,1.0,archived_Fig3_workbook
+山西,Shanxi,SX,Central,High,GF,绿色金融,Green finance,59.0,1.04,archived_Fig3_workbook
+内蒙古,Inner Mongolia,IM,West,High,GF,绿色金融,Green finance,36.0,1.22,archived_Fig3_workbook
+辽宁,Liaoning,LN,East,Middle,GF,绿色金融,Green finance,22.0,1.05,archived_Fig3_workbook
+吉林,Jilin,JL,West,Low,GF,绿色金融,Green finance,34.0,1.13,archived_Fig3_workbook
+黑龙江,Heilongjiang,HL,West,Middle,GF,绿色金融,Green finance,28.0,1.15,archived_Fig3_workbook
+上海,Shanghai,SH,East,Low,GF,绿色金融,Green finance,48.0,1.01,archived_Fig3_workbook
+江苏,Jiangsu,JS,East,Low,GF,绿色金融,Green finance,53.0,1.05,archived_Fig3_workbook
+浙江,Zhejiang,ZJ,East,Low,GF,绿色金融,Green finance,42.0,1.01,archived_Fig3_workbook
+安徽,Anhui,AH,Central,Middle,GF,绿色金融,Green finance,35.0,1.09,archived_Fig3_workbook
+福建,Fujian,FJ,East,Low,GF,绿色金融,Green finance,34.0,1.08,archived_Fig3_workbook
+江西,Jiangxi,JX,Central,Middle,GF,绿色金融,Green finance,44.0,1.14,archived_Fig3_workbook
+山东,Shandong,SD,East,Low,GF,绿色金融,Green finance,61.0,1.07,archived_Fig3_workbook
+河南,Henan,HA,Central,Middle,GF,绿色金融,Green finance,54.0,1.08,archived_Fig3_workbook
+湖北,Hubei,HB,Central,Middle,GF,绿色金融,Green finance,54.0,1.02,archived_Fig3_workbook
+湖南,Hunan,HN,Central,Middle,GF,绿色金融,Green finance,47.0,1.01,archived_Fig3_workbook
+广东,Guangdong,GD,East,Low,GF,绿色金融,Green finance,59.0,1.06,archived_Fig3_workbook
+广西,Guangxi,GX,West,High,GF,绿色金融,Green finance,36.0,1.05,archived_Fig3_workbook
+海南,Hainan,HI,East,Low,GF,绿色金融,Green finance,14.0,1.06,archived_Fig3_workbook
+重庆,Chongqing,CQ,West,Middle,GF,绿色金融,Green finance,45.0,1.02,archived_Fig3_workbook
+四川,Sichuan,SC,West,Middle,GF,绿色金融,Green finance,27.0,1.14,archived_Fig3_workbook
+贵州,Guizhou,GZ,West,High,GF,绿色金融,Green finance,32.0,1.07,archived_Fig3_workbook
+云南,Yunnan,YN,West,High,GF,绿色金融,Green finance,34.0,1.01,archived_Fig3_workbook
+陕西,Shaanxi,SN,West,Middle,GF,绿色金融,Green finance,56.0,1.09,archived_Fig3_workbook
+甘肃,Gansu,GS,West,High,GF,绿色金融,Green finance,42.0,1.06,archived_Fig3_workbook
+青海,Qinghai,QH,West,High,GF,绿色金融,Green finance,50.0,1.18,archived_Fig3_workbook
+宁夏,Ningxia,NX,West,High,GF,绿色金融,Green finance,48.0,1.04,archived_Fig3_workbook
+新疆,Xinjiang,XJ,West,High,GF,绿色金融,Green finance,12.0,1.2,archived_Fig3_workbook
+北京,Beijing,BJ,East,Low,TAX,税收支持,Tax support,15.0,1.5,archived_Fig3_workbook
+天津,Tianjin,TJ,East,Low,TAX,税收支持,Tax support,32.0,2.03,archived_Fig3_workbook
+河北,Hebei,HE,East,High,TAX,税收支持,Tax support,27.0,1.59,archived_Fig3_workbook
+山西,Shanxi,SX,Central,High,TAX,税收支持,Tax support,42.0,1.63,archived_Fig3_workbook
+内蒙古,Inner Mongolia,IM,West,High,TAX,税收支持,Tax support,30.0,1.69,archived_Fig3_workbook
+辽宁,Liaoning,LN,East,Middle,TAX,税收支持,Tax support,17.0,1.61,archived_Fig3_workbook
+吉林,Jilin,JL,West,Low,TAX,税收支持,Tax support,20.0,1.68,archived_Fig3_workbook
+黑龙江,Heilongjiang,HL,West,Middle,TAX,税收支持,Tax support,20.0,1.6,archived_Fig3_workbook
+上海,Shanghai,SH,East,Low,TAX,税收支持,Tax support,28.0,1.57,archived_Fig3_workbook
+江苏,Jiangsu,JS,East,Low,TAX,税收支持,Tax support,57.0,1.68,archived_Fig3_workbook
+浙江,Zhejiang,ZJ,East,Low,TAX,税收支持,Tax support,33.0,1.68,archived_Fig3_workbook
+安徽,Anhui,AH,Central,Middle,TAX,税收支持,Tax support,36.0,1.62,archived_Fig3_workbook
+福建,Fujian,FJ,East,Low,TAX,税收支持,Tax support,32.0,1.7,archived_Fig3_workbook
+江西,Jiangxi,JX,Central,Middle,TAX,税收支持,Tax support,33.0,2.02,archived_Fig3_workbook
+山东,Shandong,SD,East,Low,TAX,税收支持,Tax support,61.0,2.0,archived_Fig3_workbook
+河南,Henan,HA,Central,Middle,TAX,税收支持,Tax support,46.0,1.75,archived_Fig3_workbook
+湖北,Hubei,HB,Central,Middle,TAX,税收支持,Tax support,33.0,1.58,archived_Fig3_workbook
+湖南,Hunan,HN,Central,Middle,TAX,税收支持,Tax support,29.0,1.62,archived_Fig3_workbook
+广东,Guangdong,GD,East,Low,TAX,税收支持,Tax support,48.0,1.63,archived_Fig3_workbook
+广西,Guangxi,GX,West,High,TAX,税收支持,Tax support,33.0,1.91,archived_Fig3_workbook
+海南,Hainan,HI,East,Low,TAX,税收支持,Tax support,14.0,1.75,archived_Fig3_workbook
+重庆,Chongqing,CQ,West,Middle,TAX,税收支持,Tax support,40.0,1.87,archived_Fig3_workbook
+四川,Sichuan,SC,West,Middle,TAX,税收支持,Tax support,32.0,1.75,archived_Fig3_workbook
+贵州,Guizhou,GZ,West,High,TAX,税收支持,Tax support,31.0,1.65,archived_Fig3_workbook
+云南,Yunnan,YN,West,High,TAX,税收支持,Tax support,35.0,1.65,archived_Fig3_workbook
+陕西,Shaanxi,SN,West,Middle,TAX,税收支持,Tax support,34.0,1.7,archived_Fig3_workbook
+甘肃,Gansu,GS,West,High,TAX,税收支持,Tax support,38.0,1.69,archived_Fig3_workbook
+青海,Qinghai,QH,West,High,TAX,税收支持,Tax support,36.0,1.66,archived_Fig3_workbook
+宁夏,Ningxia,NX,West,High,TAX,税收支持,Tax support,53.0,1.58,archived_Fig3_workbook
+新疆,Xinjiang,XJ,West,High,TAX,税收支持,Tax support,13.0,1.84,archived_Fig3_workbook

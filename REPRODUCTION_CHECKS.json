@@ -1,0 +1,61 @@
+{
+  "scripts": [
+    {
+      "script": "sensitivity/02_model/summarize_models.py",
+      "exit_code": 0
+    },
+    {
+      "script": "sensitivity/02_model/verify_results.py",
+      "exit_code": 0
+    },
+    {
+      "script": "sensitivity/03_matching/run_matching_sensitivity.py",
+      "exit_code": 0
+    },
+    {
+      "script": "sensitivity/04_counterfactual/reconstruct_comparisons.py",
+      "exit_code": 0
+    },
+    {
+      "script": "sensitivity/05_build/regenerate_sensitivity_figures.py",
+      "exit_code": 0
+    },
+    {
+      "script": "supplementary/regenerate_from_tables.py",
+      "exit_code": 0
+    }
+  ],
+  "compiled_python_files": 8,
+  "unchanged_csv_and_model_files": 804,
+  "model_numerical_verification": {
+    "independent_matching_checks": 162,
+    "matching_all_passed": true,
+    "full_repeat_fits": 54,
+    "repeat_all_passed": true,
+    "max_repeat_coefficient_difference": 0.0,
+    "max_repeat_fitted_difference": 0.0
+  },
+  "matching_checks": {
+    "frozen_events": 1004,
+    "frozen_breaks": 24,
+    "baseline_membership_equals_historical": false,
+    "baseline_scope_difference": "Jiangsu 2015 ETS matched to 2017 break excluded by the uniform operational ETS scope criterion; historical row unchanged",
+    "baseline_rows": 118,
+    "baseline_breaks": 22,
+    "all_nested_windows_pass": true,
+    "scenarios": 10,
+    "all_matched_allocations_close": true,
+    "historical_denominator_changed_rows": 22,
+    "historical_denominator_max_change_pp": 5.467247725264498,
+    "all_ETS_candidate_years_adjudicated": true,
+    "eligibility_status_IM2017": "unresolved, bracketed by E0/E1; score unchanged"
+  },
+  "supplementary_checks": {
+    "verified_annual_rows": 3610,
+    "verified_province_tool_pairs": 420,
+    "observed_stringency_pairs": 377,
+    "dated_main_occurrences": 9183,
+    "maximum_recomputed_stringency_difference": 4.440892098500626e-16
+  },
+  "scope": "The supplied analysis stages ran successfully from relative paths in the existing environment. Model fitting was not repeated for packaging; original 54-model numerical repeats were rechecked. This is not a fresh-machine installation or validation of the full upstream pipeline."
+}

@@ -1,0 +1,2 @@
+# Preserve the delivered bytes for FILE_MANIFEST.csv verification on all platforms.
+* -text

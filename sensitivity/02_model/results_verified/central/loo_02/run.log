@@ -1,0 +1,53 @@
+NEW ANALYSIS 10 central leave_one_out excluded: 河南省 
+Start: 2026-11-27 20:29:17 
+log_emission_intensity ~ log_gdp_per_capita + log_population + 
+    log_industry_structure + log_energy_structure + log_energy_intensity + 
+    log_total_gdp_squared + province:trend
+<environment: 0x0000023f0657df90>
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 1 of 6:
+19 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 2 of 6:
+17 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 3 of 6:
+19 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 4 of 6:
+19 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 5 of 6:
+19 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+UIS1.fesis block 6 of 6:
+13 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 
+
+GETS of union of retained UIS1.fesis variables... 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+6 path(s) to search
+Searching: 1 2 3 4 5 6 
+
+GETS of union of ALL retained variables...
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+End: 2026-11-27 20:29:18 elapsed: 0.98999999999999844 status: success 
