@@ -1,6 +1,6 @@
-# New sensitivity analyses. Writes only to --output-dir (default: results beside script).
-# Usage: Rscript --vanilla run_models.R [--input-dir PATH] [--output-dir PATH]
-# Packages must already exist in R_LIBS / default library. No installation or sourcing.
+# Fit the regional break-detection models and leave-one-province-out specifications.
+# Rscript --vanilla run_models.R [--input-dir PATH] [--output-dir PATH] [--only SPEC]
+# Requires getspanel and gets. Estimates are written to results/ by default.
 main <- function() {
   if(.Platform$OS.type=='windows') Sys.setlocale('LC_CTYPE','.UTF-8')
   options(digits=17)

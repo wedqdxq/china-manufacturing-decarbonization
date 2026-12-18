@@ -1,4 +1,4 @@
-"""Produce new SI panels from independently audited point data; source plots remain untouched."""
+"""Plot provincial policy frequency and mean stringency for Supplementary Figure 1."""
 from pathlib import Path
 import json, math, textwrap, os, sys
 ROOT=Path(__file__).resolve().parent
@@ -36,7 +36,7 @@ def panel(ax, tool, letter):
         rho=float(spearmanr(x,y).statistic)
         quadrants={'LF_LS':int(sum((x<xm)&(y<ym))),'LF_HS':int(sum((x<xm)&(y>=ym))),'HF_LS':int(sum((x>=xm)&(y<ym))),'HF_HS':int(sum((x>=xm)&(y>=ym)))}
         labels=list(dict.fromkeys([*np.argsort(residual)[-2:].tolist(),*np.argsort(residual)[:2].tolist()]))
-        # Keep labels inside the data space but offset away from the nearest median.
+        # Offset province labels away from the median lines.
         for i in labels:
             dx=4 if x[i]<=xm else -4;dy=5 if y[i]<=ym else -5
             overrides={('RE','GD'):(6,5),('RE','YN'):(4,-10),('RE','SX'):(20,14),('RE','SD'):(26,-1),('ECF','SD'):(7,7),('ECF','GX'):(1,18),('ECF','HB'):(28,-3),('ECF','JS'):(42,6),('TAX','TJ'):(-5,5),('TAX','JX'):(5,-9)}
@@ -77,7 +77,7 @@ fig.subplots_adjust(left=.087,right=.985,top=.93,bottom=.13,wspace=.31,hspace=.4
 fig.savefig(ROOT/'Supplementary_Figure_policy_frequency_stringency_9tools.png',dpi=400,facecolor='white')
 fig.savefig(ROOT/'Supplementary_Figure_policy_frequency_stringency_9tools.pdf',facecolor='white')
 plt.close(fig)
-# Individual panels are provided at larger size for reuse; no inference changes.
+# Save each panel at full size.
 for i,tool in enumerate(selected):
     fig,ax=plt.subplots(figsize=(3.4,3.25));panel(ax,tool,chr(97+i))
     ax.set_xlabel('Policy frequency',fontsize=8);ax.set_ylabel('Mean annual stringency score',fontsize=8)

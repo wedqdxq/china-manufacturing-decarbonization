@@ -1,7 +1,4 @@
-"""Summarize all preregistered model runs. Python standard library only.
-
-Outputs source-data CSVs, one-to-one event matches and baseline QA. No source writes.
-"""
+"""Summarise regional estimates and match downward breaks across model specifications."""
 from pathlib import Path
 import csv, json, math, hashlib, statistics
 from functools import lru_cache
@@ -27,8 +24,8 @@ def steps(p):
     return out
 
 def match_one_to_one(base,alt,tol):
-    """Maximum cardinality then minimum total date distance, within each province.
-    Sorted 1D dates allow an optimal monotone assignment; tie order is deterministic.
+    """Maximise the number of pairs within a province, then minimise total date distance.
+    Sorting dates permits an order-preserving assignment with deterministic ties.
     """
     pairs=[]
     for province in sorted(set(r['province'] for r in base)):
@@ -45,7 +42,7 @@ def match_one_to_one(base,alt,tol):
         pairs.extend((b[i],a[j]) for i,j in dp(0,0)[2])
     return pairs
 
-# Meaningful matching invariants, including two baseline dates competing for one event.
+# Check that competing baseline dates cannot share the same alternative break.
 _b=[dict(province='A',year=2000),dict(province='A',year=2002)]
 _a=[dict(province='A',year=2001)]
 assert len(match_one_to_one(_b,_a,1))==1

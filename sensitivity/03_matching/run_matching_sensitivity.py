@@ -1,8 +1,4 @@
-"""Frozen-design policy matching sensitivity; standard-library Python only.
-
-Run: python -B run_matching_sensitivity.py [--output-dir results]
-Inputs and output are local. Source data outside this folder are never written.
-"""
+"""Compare five policy windows under two treatments of the 2017 Inner Mongolia event."""
 from pathlib import Path
 from collections import defaultdict
 from itertools import combinations
@@ -42,8 +38,8 @@ def main():
                 if r['tool']=='ETS':
                     d=ets[(r['province'],r['year'])];keep=d['retain']=='1';reason=d['reason'];status='province_year_ETS_scope_checked'
                 elif ekey(r)==UNRESOLVED:
-                    keep=scenario=='E1';reason='unresolved event included without changing score' if keep else 'historical exclusion retained as sensitivity scenario, not a resolved eligibility judgment';status='unresolved_scenario'
-                else:keep=True;reason='frozen classified event retained';status='frozen_event_not_independently_readjudicated'
+                    keep=scenario=='E1';reason='E1 includes the 2017 Inner Mongolia event at its recorded score' if keep else 'E0 excludes the 2017 Inner Mongolia event because eligibility is uncertain';status='unresolved_scenario'
+                else:keep=True;reason='Meets the timing criterion under the original instrument classification';status='frozen_event_not_independently_readjudicated'
                 all_decisions.append({'scenario':scenario,'window':label,**r,'offset':r['year']-r['break_year'],'retain':int(keep),'eligibility_status':status,'reason':reason})
                 if keep:ret.append(r)
             allocated=m.allocate(ret)
@@ -51,7 +47,7 @@ def main():
     b0=runs['E0','B2']['rows']
     historical_keys={m.key(r) for r in historical}
     removed=historical_keys-{m.key(r) for r in b0}
-    assert removed=={('江苏省',2017,'ETS',2015)},'Only the newly identified Jiangsu ETS inconsistency may separate this scope-checked baseline from historical membership'
+    assert removed=={('江苏省',2017,'ETS',2015)},'Expected the Jiangsu 2015 ETS event to be the only link removed from the original table'
     assert not {m.key(r) for r in b0}-historical_keys
     for s in ('E0','E1'):
         for x,y in [('B1','B2'),('B2','B3'),('B2','S2'),('B3','S3'),('S2','S3')]:
@@ -83,7 +79,7 @@ def main():
         tool_rows.extend(trs)
         er=[r for r in episodes if r['scenario']==s and r['window']==label]
         summaries.append({'scenario':s,'window':label,'lower_offset':run['low'],'upper_offset':run['high'],'raw_candidate_rows':len(run['candidate']),'retained_event_rows':len(rows),'matched_breaks':closed,'provinces_with_match':len({r['province'] for r in rows}),'unique_tools':len(trs),'break_tool_incidences':sum(r['unique_tools'] for r in er),'ETS_rows_excluded':sum(r['tool']=='ETS' for r in run['candidate'])-sum(r['tool']=='ETS' for r in rows),'unresolved_rows_excluded':sum(ekey(r)==UNRESOLVED for r in run['candidate']) if s=='E0' else 0,'rows_added_vs_baseline':len(keys-basekeys),'rows_lost_vs_baseline':len(basekeys-keys),'event_key_jaccard':jaccard(keys,basekeys),'mean_episode_tool_jaccard':avg(prs),'jaccard_episode_denominator':len(prs),'identical_portfolios_among_24':sum(r['portfolio_unchanged'] for r in er),'newly_matched_breaks':sum(r['newly_matched'] for r in er),'lost_matched_breaks':sum(r['lost_match'] for r in er),'post_break_event_rows':sum(r['year']>r['break_year'] for r in rows),'max_abs_closure_error_pp':maxerror})
-    # Historical denominator repair is not counted as a sensitivity perturbation.
+    # Recompute the denominator with original membership held fixed.
     oldmap={m.key(r):r for r in historical}; histcmp=[]
     historical_closed=m.allocate([r for r in m.candidates(events,breaks,-2,0) if m.key(r) in oldmap])
     for r in historical_closed:
@@ -94,8 +90,8 @@ def main():
         n=b0map.get(k);scope_cmp.append({**h,'scope_checked_allocation':n['allocation'] if n else None,'scope_allocation_change_pp':n['allocation']-h['allocation'] if n else None,'scope_retained':n is not None})
     outputs={'scenario_summary':summaries,'episode_comparison':episodes,'allocated_events':event_rows,'tool_allocation_summary':tool_rows,'cooccurrence_pairs':pair_rows,'candidate_decisions':all_decisions,'historical_denominator_comparison':histcmp,'ETS_scope_comparison':scope_cmp}
     for name,rows in outputs.items():write(out/(name+'.csv'),rows)
-    checks={'frozen_events':len(events),'frozen_breaks':len(breaks),'baseline_membership_equals_historical':False,'baseline_scope_difference':'Jiangsu 2015 ETS matched to 2017 break excluded by the uniform operational ETS scope criterion; historical row unchanged','baseline_rows':len(b0),'baseline_breaks':len({m.episode(r) for r in b0}),'all_nested_windows_pass':True,'scenarios':len(summaries),'all_matched_allocations_close':all(r['max_abs_closure_error_pp']<1e-10 for r in summaries),'historical_denominator_changed_rows':sum(abs(r['change_pp'])>1e-8 for r in histcmp),'historical_denominator_max_change_pp':max(abs(r['change_pp']) for r in histcmp),'all_ETS_candidate_years_adjudicated':True,'eligibility_status_IM2017':'unresolved, bracketed by E0/E1; score unchanged'}
-    manifest={'python':platform.python_version(),'implementation':'standard library; deterministic; no random sampling','design':'DESIGN.md','window_sign':'policy year minus break year, inclusive','scope':'new matching sensitivity conditional on frozen detected breaks and frozen policy scores; not new causal estimates','input_sha256':{p.name:sha(p) for p in sorted((ROOT/'inputs').glob('*'))},'code_sha256':{p.name:sha(p) for p in [ROOT/'run_matching_sensitivity.py',ROOT/'matching_core.py',ROOT/'DESIGN.md']},'output_sha256':{name+'.csv':sha(out/(name+'.csv')) for name in outputs},'checks':checks}
+    checks={'frozen_events':len(events),'frozen_breaks':len(breaks),'baseline_membership_equals_historical':False,'baseline_scope_difference':'The operating-scheme criterion excludes the Jiangsu 2015 reporting measure linked to the 2017 break.','baseline_rows':len(b0),'baseline_breaks':len({m.episode(r) for r in b0}),'all_nested_windows_pass':True,'scenarios':len(summaries),'all_matched_allocations_close':all(r['max_abs_closure_error_pp']<1e-10 for r in summaries),'historical_denominator_changed_rows':sum(abs(r['change_pp'])>1e-8 for r in histcmp),'historical_denominator_max_change_pp':max(abs(r['change_pp']) for r in histcmp),'all_ETS_candidate_years_adjudicated':True,'eligibility_status_IM2017':'Eligibility uncertain. E0 excludes the event and E1 retains its recorded score.'}
+    manifest={'python':platform.python_version(),'implementation':'Deterministic matching with the Python standard library','design':'DESIGN.md','window_sign':'policy year minus break year, inclusive','scope':'Five timing windows and two eligibility scenarios with fixed break dates and policy scores.','input_sha256':{p.name:sha(p) for p in sorted((ROOT/'inputs').glob('*'))},'code_sha256':{p.name:sha(p) for p in [ROOT/'run_matching_sensitivity.py',ROOT/'matching_core.py',ROOT/'DESIGN.md']},'output_sha256':{name+'.csv':sha(out/(name+'.csv')) for name in outputs},'checks':checks}
     (out/'run_manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps(checks,ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

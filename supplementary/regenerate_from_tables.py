@@ -1,8 +1,4 @@
-"""Portable regeneration of the NEW descriptive SI tables/plots, not the full paper pipeline.
-
-Inputs are four CSVs beside this script. No original local-drive path is read.
-Run: python regenerate_from_tables.py
-"""
+"""Calculate provincial and group summaries and regenerate Supplementary Figure 1."""
 from pathlib import Path
 import sys, os, json, hashlib, runpy, platform
 ROOT=Path(__file__).resolve().parent
@@ -55,7 +51,7 @@ for _,r in summary[summary.group=='National'].iterrows():
     wide.append(row)
 pd.DataFrame(wide).to_csv(ROOT/'summary_national_regional_wide.csv',index=False,encoding='utf-8-sig')
 runpy.run_path(str(ROOT/'build_supplementary_figures.py'),run_name='__main__')
-report={'scope':'New descriptive SI summaries and nine policy-frequency/stringency panels only; not full classification, scoring or causal effect estimation.','python':platform.python_version(),'versions':{name:importlib.metadata.version(name) for name in ['numpy','pandas','matplotlib','scipy','pillow']},'input_sha256':{name:hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in ['province_tool_metrics.csv','annual_stringency.csv','plot_points.csv','breaks_verified.csv']},'verified_annual_rows':len(a),'verified_province_tool_pairs':len(p),'observed_stringency_pairs':int(p.mean_annual_stringency.notna().sum()),'dated_main_occurrences':int(freq.sum()),'maximum_recomputed_stringency_difference':score_error,'summary_comparison_max_abs_difference':comparison,'unmatched_breaks':b[~b.retained_matched].to_dict(orient='records')}
+report={'scope':'Policy frequency and stringency by province and instrument, Supplementary Tables 10–11 and Supplementary Figure 1.','python':platform.python_version(),'versions':{name:importlib.metadata.version(name) for name in ['numpy','pandas','matplotlib','scipy','pillow']},'input_sha256':{name:hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in ['province_tool_metrics.csv','annual_stringency.csv','plot_points.csv','breaks_verified.csv']},'verified_annual_rows':len(a),'verified_province_tool_pairs':len(p),'observed_stringency_pairs':int(p.mean_annual_stringency.notna().sum()),'dated_main_occurrences':int(freq.sum()),'maximum_recomputed_stringency_difference':score_error,'summary_comparison_max_abs_difference':comparison,'unmatched_breaks':b[~b.retained_matched].to_dict(orient='records')}
 (ROOT/'portable_reproduction_check.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
 (ROOT/'requirements-figures.txt').write_text('\n'.join(f'{name}=={version}' for name,version in report['versions'].items())+'\n',encoding='utf-8')
 print(json.dumps(report,ensure_ascii=False,indent=2))

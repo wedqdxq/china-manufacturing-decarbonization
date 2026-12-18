@@ -1,17 +1,28 @@
-# Prespecified local model sensitivity analysis
+# Model specifications and break retention
 
-Design frozen before fitting on 27 November 2026. These are new analyses, not historical results. The baseline input is the frozen 690 province-years for 2000–2022 and the original study-specific eastern, central and western groups. No scoring or source files are changed.
+## Baseline
 
-Seven specifications, each fitted separately in the three regions: baseline (selection threshold 0.05); threshold 0.001; threshold 0.01; threshold 0.10; impulse indicator saturation (IIS) in addition to province-specific step indicators; removal of province-specific linear trends; and removal of log energy intensity from the control set. Thus 21 full-sample regional fits. Additionally, leave out each province once from its own region and refit the baseline on all remaining provinces (30 fits). Total 51.
+The dependent variable is log manufacturing carbon intensity. Each regional model includes province and year fixed effects, province-specific linear trends and controls for log GDP per capita, log population, log industrial structure, log energy structure, log energy intensity and the square of log total GDP.
 
-All other settings are frozen: two-way fixed effects, fesis=TRUE, ar=0, maximum block size 20, original factor order, and audit seed 20261120 reset for every fit. Selection is re-run, not merely evaluated with historical coefficients. Each outcome, warning or failure is retained; no best-run selection or random-seed search. Automatic graphics are disabled, and console search information is logged. Both positive and negative steps and IIS coefficients are exported.
+[run_models.R](run_models.R) selects province-specific step indicators using `getspanel::isatpanel` with `fesis = TRUE`, `ar = 0`, a maximum block size of 20 and a baseline selection threshold of 0.05. Each fit uses seed 20261120 and the [province order](inputs/province_levels.csv) within its region. The script repeats indicator selection for every specification and records both positive and negative steps.
 
-Science source inspiration: code 08 varies thresholds 0.001/0.01 and IIS; code 16 performs country leave-one-out and treats dates within two years as retained. The baseline here is 0.05, so 0.10 is a deliberately more permissive local stress test. Trend and energy-intensity exclusions are local specification diagnostics, not replicas of Science's continent-by-year effects or sector-specific additional controls. They probe dependence on secular trends and a potentially outcome-related control. No comparison selects a preferred replacement model.
+## Alternative specifications
 
-Retention is evaluated against the 24 baseline downward breaks, within the same province and requiring a downward coefficient. Exact-year, ±1-year and ±2-year maximum-cardinality one-to-one matching is reported (minimum total date distance breaks ties). One alternative event cannot retain two baseline events. The Science-style existence-within-±2-year measure is also reported separately. For leave-one-out fits, baseline events in the excluded province are omitted from the denominator. Coefficient/magnitude differences are summarized only among matched events, with date tolerance stated. Negative-break magnitude is 100*(1-exp(coef)). Timing tolerances are descriptive matching rules, not estimated confidence intervals. Model-selection thresholds are not an externally validated realized false-discovery rate.
+| Specification | Change from the baseline |
+| --- | --- |
+| `alpha_0001`, `alpha_001`, `alpha_010` | Set the selection threshold to 0.001, 0.01 or 0.10, respectively. |
+| `with_iis` | Select impulse indicators jointly with steps. Only steps enter the break count. |
+| `no_province_trend` | Omit province-specific linear trends. |
+| `no_energy_intensity` | Omit log energy intensity. |
+| `no_gdp_squared` | Omit the square of log total GDP. |
+| `leave_one_out` | Omit one province at a time and refit its regional baseline model. |
 
-Software, inputs, formula, seed, elapsed time and errors are recorded per run. Conventional coefficient standard errors are exported as model output but are not relabelled as valid post-selection confidence intervals. No policy matching, attribution or causal validation follows automatically from breakpoint retention.
+The selection threshold governs which indicators enter the model. The reported coefficient standard errors do not account for indicator selection.
 
-## Amendment before inspecting results
+## Comparing dates and magnitudes
 
-After launching the initial batch, but before opening its logs, estimates or retention results, the independent Science reference audit identified omission of GDP squared as an explicit original sensitivity check. We therefore added `no_gdp_squared` in all three regions, for 54 total regional fits. This removes the locally used squared log total GDP control; it does not silently replace it with squared log GDP per capita. The amendment is based on source-method alignment, not on observed robustness. It is executed using `--only no_gdp_squared` after the initial batch, and recorded in a separate run manifest. A fresh full invocation now performs all 54 fits.
+Each downward step is paired with at most one baseline downward step in the same province. Matching maximises the number of pairs and then minimises their total absolute difference in years. The comparison uses exact dates and tolerances of one and two years. These tolerances define matching windows and carry no confidence level.
+
+The separate measure `science_exists_pm2` counts any downward step within two years, allowing a single step to match multiple baseline dates. For a negative coefficient β, the reduction in carbon intensity is 100 × (1 − exp(β)) per cent. Differences in magnitude are calculated only for paired breaks and reported in percentage points.
+
+In each leave-one-out fit, the denominator comprises baseline breaks in the remaining provinces of that region. Across the 30 fits, 188 of 237 eligible comparisons retain a break within two years. The [summary](summary/loo_summary.json) reports both the pooled fraction and the mean of the 30 individual fractions.

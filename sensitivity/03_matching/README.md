@@ -1,55 +1,29 @@
-# Policy matching sensitivity
+# Matching policy events to breaks
 
-Run `python run_matching_sensitivity.py --output-dir results` from this directory,
-or use its path from the package root. Only the Python standard library is required.
-`matching_core.py` contains the matching and allocation functions. Inputs and
-outputs are local to this component.
+Run `python sensitivity/03_matching/run_matching_sensitivity.py` from the repository root. The script uses the Python standard library and writes tables to [results](results/). Use `--output-dir PATH` for a separate output directory.
 
-The design fixes 1,004 policy events, 24 downward breaks and the recorded scores.
-Five windows use policy year minus break year: [-1,0], [-2,0], [-3,0], [-2,+2]
-and [-3,+3]. E0 excludes the unresolved Inner Mongolia 2017 broad-financial-support
-event; E1 includes it without changing its score. This decision applies wherever
-the same event enters a window. It can therefore affect more than one break.
+The analysis compares [1,004 policy events](inputs/events.csv) with [24 downward breaks](inputs/breaks.csv). Each window gives the earliest and latest eligible policy year relative to the break. E0 excludes the 2017 broad financial support event in Inner Mongolia. E1 includes it at its recorded score. Its original eligibility remains uncertain.
 
-For E0, the five windows retain 82/118/182/195/300 links and match
-22/22/24/24/24 breaks. For E1, they retain 83/119/183/197/302 links and match
-23/23/24/24/24 breaks. The symmetric windows admit later policy events and
-address timing ambiguity; they do not show that later policies caused earlier
-emission changes. Longer windows mechanically add candidates, so 24/24 matched
-breaks is not an independent validation result.
+| Window | Years relative to break | E0 links | E0 breaks | E1 links | E1 breaks |
+| --- | --- | ---: | ---: | ---: | ---: |
+| B1 | −1 to 0 | 82 | 22 | 83 | 23 |
+| B2 | −2 to 0 | 118 | 22 | 119 | 23 |
+| B3 | −3 to 0 | 182 | 24 | 183 | 24 |
+| S2 | −2 to +2 | 195 | 24 | 197 | 24 |
+| S3 | −3 to +3 | 300 | 24 | 302 | 24 |
 
-## Separate comparisons
+A link is one event matched to one break. The E0 baseline (B2) contains 118 links and 108 distinct break–instrument pairs. The 119 links in E1 under B2 cover 23 breaks. The [original table](inputs/historical.csv) also contains 119 links but covers 22 breaks and includes a [different ETS record](jiangsu_ETS_scope.md).
 
-1. `historical_denominator_comparison.csv` fixes the historical 119-row membership
-   and recomputes allocations with the same retained set in numerator and
-   denominator. Twenty-two allocated rows change, by at most 5.467248 percentage
-   points. This arithmetic correction is not a window sensitivity test.
-2. `ETS_scope_comparison.csv` applies uniform operating eligibility and excludes
-   the Jiangsu 2015 reporting/preparation record. The resulting [-2,0] E0
-   baseline has 118 links, 22 breaks and 108 distinct break–tool pairs.
-3. Window comparisons use the [-2,0] baseline within the same eligibility scenario.
+## Results
 
-The ETS candidate universe contains 14 province-year combinations, explicitly
-covered by `inputs/ets_eligibility.csv`. Other event labels and scores are held
-fixed, not independently recoded. See `jiangsu_ETS_scope.md` for the eligibility
-distinction and official sources.
+| File | Contents |
+| --- | --- |
+| [scenario_summary.csv](results/scenario_summary.csv) | Counts, changes in portfolio composition and allocation errors for the ten scenarios |
+| [candidate_decisions.csv](results/candidate_decisions.csv) | All candidate links and the reason for retaining or excluding each one |
+| [episode_comparison.csv](results/episode_comparison.csv) | Instrument sets and their overlap with the baseline for each of the 24 breaks |
+| [allocated_events.csv](results/allocated_events.csv) | Signed change allocated to each matched event |
+| [tool_allocation_summary.csv](results/tool_allocation_summary.csv) | Average absolute allocations by instrument, event and province |
+| [cooccurrence_pairs.csv](results/cooccurrence_pairs.csv) | Number of breaks associated with each pair of instruments |
+| [run_manifest.json](results/run_manifest.json) | File checksums and numerical checks |
 
-## Output definitions
-
-- `scenario_summary.csv`: 10 scenarios and their counts, membership changes,
-  Jaccard statistics and allocation-closure errors.
-- `episode_comparison.csv`: 240 scenario–break rows. Jaccard is missing if both
-  tool sets are empty and zero if only one is empty; its denominator is reported.
-- `allocated_events.csv`: event-year allocations in every scenario.
-- `tool_allocation_summary.csv`: event means and two distinct province-weighted
-  summaries. The event convention averages event rows within province and then
-  across provinces. The episode-total convention first sums rows for the same
-  tool and break. They are not interchangeable independent causal effects.
-- `cooccurrence_pairs.csv`: the number of breaks containing each pair of tools.
-- `candidate_decisions.csv`: all candidates, eligibility decisions and reasons.
-- `run_manifest.json`: input, code and output hashes and numerical checks.
-
-All matched allocations close by construction. A policy event may match more
-than one nearby break, so allocations across breaks are not additive national
-emission reductions. The Inner Mongolia exclusion remains unresolved and is
-reported through both scenarios. Full policy texts are not redistributed.
+The [matching and allocation rules](DESIGN.md) explain the separate comparisons for the original denominator and eligibility for emissions trading.

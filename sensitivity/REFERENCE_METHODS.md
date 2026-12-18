@@ -1,40 +1,17 @@
-# Reference methods and local adaptations
+# Methods adapted from Stechemesser et al. (2024)
 
-Stechemesser et al., *Climate policies that achieved major emission reductions*,
-*Science* **385**, 884–892 (2024), https://doi.org/10.1126/science.adl6547.
-Public code v4: https://doi.org/10.5281/zenodo.12773811.
-Supplement: https://www.science.org/doi/suppl/10.1126/science.adl6547/suppl_file/science.adl6547_sm.pdf.
+Stechemesser, A. et al. [Climate policies that achieved major emission reductions](https://doi.org/10.1126/science.adl6547). *Science* **385**, 884–892 (2024). The section numbers below refer to the [supplementary materials](https://www.science.org/doi/suppl/10.1126/science.adl6547/suppl_file/science.adl6547_sm.pdf) and the script numbers to the [archived code, version 4](https://doi.org/10.5281/zenodo.12773811).
 
-| Reference analysis | Implementation in this package |
+The provincial analysis uses log manufacturing carbon intensity as the outcome and estimates separate models for three regions of China. The reference study examines sectoral emissions across countries.
+
+| Reference method | Provincial analysis |
 | --- | --- |
-| SI section 7.2; code 08: selection thresholds and IIS | Thresholds 0.001 and 0.01, plus IIS; 0.05 remains the local baseline and 0.10 is an additional permissive diagnostic |
-| SI section 7.3; codes 13–14: alternative controls | Removal of the squared log total GDP term; removal of province trends and energy intensity are additional local diagnostics |
-| SI section 7.5; code 16: leave-one-country-out estimation | Leave out each province from its own regional sample, preserving the original factor order |
-| SI section 7.6; functions 00 and code 03: symmetric policy windows | Local one-sided windows [-1,0], [-2,0], [-3,0], and symmetric [-2,+2], [-3,+3] comparisons |
-| Reference fitted comparison; functions.R line 207 | Event-specific fitted path obtained by subtracting the selected negative step coefficient after its onset |
+| Selection thresholds and impulse indicators (Section 7.2, script 08) | Compare 0.001, 0.01 and 0.10 with the baseline threshold of 0.05. In a separate fit, select impulses jointly with steps. |
+| Controls (Section 7.3, scripts 13–14) | Omit the squared log total GDP term. Two further specifications omit provincial trends or energy intensity. |
+| Leave-one-country-out estimation (Section 7.5, script 16) | Exclude each province in turn and refit its regional model. |
+| Timing of policy events (Section 7.6, scripts 00 and 03) | Compare symmetric windows of two and three years with windows that end in the break year. |
+| Fitted comparison path (`functions.R`) | Subtract the selected step coefficient from the fitted log outcome from the break year onwards. |
 
-The reference country's existence-of-a-break-within-two-years metric is reported
-separately from the primary maximum-cardinality one-to-one matching used here.
-For leave-one-out tests, baseline events in the omitted province are excluded
-from the denominator. Tolerances of zero, one and two years are descriptive
-matching rules, not confidence intervals.
+The reference criterion counts a break as retained if any downward step occurs within two years. The [model summaries](02_model/summary/specification_summary.csv) report this measure alongside one-to-one matches, which prevent a single step from accounting for multiple baseline breaks.
 
-The local model uses a manufacturing-share-weighted provincial CO2 indicator,
-not the reference study's global sectoral CO2 outcome. Province-trend and
-energy-intensity exclusions are not replicas of continent-by-year effects or
-alternative emissions inventories. Separate regional estimation already
-contains within-region year effects.
-
-The following reference analyses are not implemented here: adaptive or threshold
-LASSO; omitted-confounder sensitivity using partial R-squared; policy-informed
-candidate-step saturation; generalized synthetic control; alternative GHG
-outcomes; and policy windows based on estimated break-date intervals. The
-symmetric [-1,+1] window is also not part of the supplied matching design.
-These require separate choices about treatment, control pools, covariates,
-multiple events and pre-treatment coverage.
-
-The reference study uses externally validated CAPMF scores. Reproducing this
-study's text-based scoring rules does not transfer that validation to the local
-policy corpus. Neither breakpoint retention nor temporal policy matching
-resolves measurement error, unobserved confounding or policy-specific causal
-identification.
+These tests address sensitivity to specification and timing. They do not test the accuracy of the provincial text scores or the effect of unobserved confounding. The provincial analysis uses fixed time windows throughout.

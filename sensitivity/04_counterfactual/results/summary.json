@@ -24,7 +24,7 @@
     }
   ],
   "invariants": "All 24 event-specific paths equal fitted minus the selected coefficient after onset, and fitted in the pre-break joining year.",
-  "interpretation": "These are different conditional model comparisons, not interchangeable robustness tests or no-policy causal estimates.",
+  "interpretation": "Each path removes selected negative steps while holding the other fitted terms fixed. The paths do not estimate the causal effect of policy removal.",
   "upstream": "https://zenodo.org/records/12773811",
   "source_sha256": {
     "saved_coefficients.csv": "70921c8cfeb022bc05dfd2921d14a1af4330dfb7a9edeaece9d8b79ca1addb49",

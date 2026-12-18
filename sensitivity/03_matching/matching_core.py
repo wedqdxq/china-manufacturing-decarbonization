@@ -1,8 +1,4 @@
-"""Auditable matching diagnostic. Standard library only; no external writes.
-
-This reconstructs arithmetic from saved outputs, not causal policy effects.
-It does not choose which historical exclusions were scientifically justified.
-"""
+"""Match events to breaks and compare allocations with the original matching table."""
 from collections import defaultdict
 from pathlib import Path
 import argparse, csv, hashlib, json, math, sys
@@ -40,10 +36,10 @@ def candidates(events, breaks, lower_lag=-2, upper_lag=0):
     return sorted(result, key=key)
 
 def allocate(rows):
-    """Allocate over the supplied event set; caller owns scientific selection.
+    """Allocate each signed change in proportion to the scores of its eligible events.
 
-    Multiple years of one tool remain multiple events in the denominator.
-    Tool-level totals may be obtained by summing AFTER event-level allocation.
+    Each year of an instrument contributes a separate event to the denominator.
+    Sum the resulting event allocations to obtain the total for an instrument.
     """
     groups = defaultdict(list)
     if len({key(r) for r in rows}) != len(rows): raise ValueError('Duplicate matched event')
@@ -62,7 +58,7 @@ def allocate(rows):
     return sorted(result, key=key)
 
 def allocate_reviewed(rows, decisions):
-    """Reject incomplete review instead of silently excluding unresolved events."""
+    """Require an eligibility decision for each event before allocation."""
     lookup = {key(d):d for d in decisions}
     if len(lookup) != len(decisions): raise ValueError('Duplicate decision')
     if set(lookup) != {key(r) for r in rows}: raise ValueError('Decision set must cover all candidates exactly')
@@ -111,7 +107,7 @@ def main():
     summary,full,missing,comparisons,closure = diagnose(*tables)
     for name,rows in [('all_candidates_diagnostic',full),('historical_exclusions_to_review',missing),('historical_arithmetic_comparison',comparisons),('historical_closure',closure)]:
         write_csv(args.output_dir/(name+'.csv'),rows)
-    report = {'mode':'historical arithmetic diagnostic only; no exclusion approval or revised results', 'python':sys.version, 'inputs':{n:hashlib.sha256((args.input_dir/(n+'.csv')).read_bytes()).hexdigest() for n in ('events','breaks','historical')},'summary':summary}
+    report = {'mode':'Comparison of original event allocations with the full candidate set', 'python':sys.version, 'inputs':{n:hashlib.sha256((args.input_dir/(n+'.csv')).read_bytes()).hexdigest() for n in ('events','breaks','historical')},'summary':summary}
     (args.output_dir/'run_manifest.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps(summary,ensure_ascii=False))
 

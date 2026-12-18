@@ -1,62 +1,24 @@
-# Policy frequency, stringency and supplementary panels
+# Policy frequency and stringency
 
-Run `python regenerate_from_tables.py` in this directory, or use the script path
-from the package root. Dependencies are in `requirements-figures.txt`. The script
-reads four local CSV files and calls `build_supplementary_figures.py`; it does not
-require the original project directory or policy full texts.
+Run `python supplementary/regenerate_from_tables.py` from the repository root after installing the [Python dependencies](../requirements.txt). The script generates Supplementary Tables 10–11 and Supplementary Fig. 1.
 
-## Inputs and definitions
+## Measurement and coverage
 
-- `province_tool_metrics.csv`: 420 province–instrument combinations, including
-  377 with observed stringency, and study-region and carbon-intensity group labels.
-- `annual_stringency.csv`: 3,610 province–instrument–year means. The main
-  2007–2022 inventory contributes 3,478 means and 9,183 dated instrument records;
-  targeted 2002–2006 additions contribute 132 means and 360 records.
-- `plot_points.csv`: plotted frequency and stringency coordinates. Stringency
-  retains the archived two-decimal plotting precision; tables use unrounded means.
-- `breaks_verified.csv`: all 24 downward breaks, with historical matched status.
+**Frequency.** A document contributes one occurrence for each instrument it contains. The 2007–2022 inventory contains 9,183 dated occurrences, or 306.10 per province over the period. Six documents with 16 undated records are excluded. Provincial averages include zero counts.
 
-Frequency counts dated document–instrument occurrences in the 2007–2022 main
-inventory; one document can contribute several instrument occurrences. Six
-document identifiers account for 16 scored records without a year and are not
-included in this dated measure. Mean written stringency first averages records
-within province–instrument–year and then averages years with observations.
-Missing years are neither zero-filled nor carried forward.
+**Stringency.** For each instrument in each province, the script first averages scores within a year and then averages the observed annual means with equal weights. Years without observations are omitted. The 3,610 annual means comprise 3,478 from the main inventory and 132 from 360 additional records for 2002–2006. Across the 377 province–instrument pairs with scores, mean stringency is 1.7523.
 
-Regional frequency averages include all provinces, with zero recorded frequency
-where absent. Stringency averages include only observed province–instrument
-pairs, with denominators reported separately. The study-specific western group
-includes Jilin and Heilongjiang. This is not an official geographical division.
+| Input | Unit of observation |
+| --- | --- |
+| [province_tool_metrics.csv](province_tool_metrics.csv) | All 420 province–instrument pairs, with region and carbon-intensity group |
+| [annual_stringency.csv](annual_stringency.csv) | One mean per observed province, instrument and year |
+| [plot_points.csv](plot_points.csv) | Provincial coordinates with stringency rounded to two decimals for plotting and correlations |
+| [breaks_verified.csv](breaks_verified.csv) | The 24 downward breaks, with their original policy-match status |
 
-The cumulative frequency mean is 9,183/30 = 306.10 occurrences per province.
-Mean stringency is 1.7522782957365 across 377 observed province–instrument pairs,
-including available early supplementary records. This is not an estimate of
-complete nationwide policy effort over 2000–2022. Other aggregation conventions
-are listed separately in `baseline_options.csv` after regeneration.
+## Tables and figure
 
-## Outputs
+The [frequency table](Supplementary_Table_policy_frequency.csv) and [stringency table](Supplementary_Table_policy_stringency.csv) use unrounded values. The [group summaries](summary_by_tool_and_group.csv) report the number of observations for each instrument nationally, by region and by carbon-intensity group. [Alternative averages](baseline_options.csv) show how the results vary with weighting.
 
-The entry point generates national/regional frequency and stringency tables,
-denominator-explicit summaries for seven groups, a nine-panel supplementary
-figure, individual panels and `portable_reproduction_check.json`.
+[Supplementary Fig. 1](Supplementary_Figure_policy_frequency_stringency_9tools.pdf) shows one point per province with an observed score. Panels a–i show FFR, ETS, RE, ECF, TR, CP, GGC, BFS and TAX, respectively. Panels c and f cover 25 and 21 provinces. Only Henan has an observed score in panel g, so no line or correlation is shown. The fitted lines and normal-approximation bands describe the plotted data.
 
-Panel order is a FFR, b ETS, c RE, d ECF, e TR, f CP, g GGC, h BFS and i TAX.
-Points represent provinces with observed scores. Fits and normal-approximation
-bands are descriptive; correlations use the plotted two-decimal values.
-Panel c has 25 observed provinces, f has 21, and g only Henan; the latter has no
-correlation or fitted line. Missing stringency is not displayed as zero.
-IFS means industry-specific financial support; BFS means broad financial
-support. ETS text records do not imply operation of a local trading pilot in
-every province; matching eligibility is treated separately.
-
-Checks cover the annual-to-province means, all 420 province–instrument
-combinations, 9,183 dated occurrences and the 24-break input. The verified break
-magnitudes range from 9.4800501550784% (Henan, 2015) to 33.4768620522113%
-(Heilongjiang, 2005). The historical 22 matched breaks have the same extrema.
-The capacity-control point with 27 occurrences and stringency 2.6525 is Liaoning;
-its stringency is an average of 10 observed annual means, not a direct average
-of its 27 records.
-
-These routines reproduce descriptive tables and plots from prepared inputs.
-They do not independently validate the upstream policy classification, scoring
-or causal interpretation. The accompanying workbook is in `../data/`.
+BFS denotes broad financial support and IFS denotes industry-specific financial support. For emissions trading (ETS), the [matching criteria](../sensitivity/03_matching/DESIGN.md) distinguish policy references to trading from the operation of a local scheme.

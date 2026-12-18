@@ -8,5 +8,5 @@
     "numpy": "2.3.5",
     "pillow": "13.0.0"
   },
-  "validation": "Full frozen R entrypoint run twice with identical numerical results; no clean-machine installation claim."
+  "validation": "Both executions of the 54 model configurations yielded identical coefficients and fitted values."
 }

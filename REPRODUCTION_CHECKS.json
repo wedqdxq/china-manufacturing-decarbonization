@@ -39,7 +39,7 @@
     "frozen_events": 1004,
     "frozen_breaks": 24,
     "baseline_membership_equals_historical": false,
-    "baseline_scope_difference": "Jiangsu 2015 ETS matched to 2017 break excluded by the uniform operational ETS scope criterion; historical row unchanged",
+    "baseline_scope_difference": "The operating-scheme criterion excludes the Jiangsu 2015 reporting measure linked to the 2017 break.",
     "baseline_rows": 118,
     "baseline_breaks": 22,
     "all_nested_windows_pass": true,
@@ -48,7 +48,7 @@
     "historical_denominator_changed_rows": 22,
     "historical_denominator_max_change_pp": 5.467247725264498,
     "all_ETS_candidate_years_adjudicated": true,
-    "eligibility_status_IM2017": "unresolved, bracketed by E0/E1; score unchanged"
+    "eligibility_status_IM2017": "Eligibility uncertain. E0 excludes the event and E1 retains its recorded score."
   },
   "supplementary_checks": {
     "verified_annual_rows": 3610,
@@ -57,5 +57,5 @@
     "dated_main_occurrences": 9183,
     "maximum_recomputed_stringency_difference": 4.440892098500626e-16
   },
-  "scope": "The supplied analysis stages ran successfully from relative paths in the existing environment. Model fitting was not repeated for packaging; original 54-model numerical repeats were rechecked. This is not a fresh-machine installation or validation of the full upstream pipeline."
+  "scope": "The six Python scripts were run with the supplied estimates. The model checks compare two sets of estimates for 54 configurations. They do not test installation on a new machine or the construction of the source data."
 }

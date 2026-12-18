@@ -1,31 +1,9 @@
-# Execution and numerical verification
+# Numerical verification
 
-The initial design contained 51 regional fits. The squared-GDP omission was
-added in all three regions following the reference-method comparison before
-numerical results were inspected, giving 54 configurations. All model fits
-completed successfully.
+The [first set of estimates](results/) comprises [51 regional fits](results/run_manifest.csv) and [three additional fits without squared log GDP](results/run_manifest_no_gdp_squared.csv). The latter specification was added after comparison with the reference methods and before inspection of the estimates. The [repeat run](results_verified/run_manifest.csv) fitted all 54 configurations together using the same inputs, settings and seed.
 
-The initial process exited with a parsing error after saving its last model:
-the script file had been edited while its already parsed main function was
-running. This was a process-level script-stream error, not a failed fitted
-model. The frozen complete entry point was subsequently run without editing
-into `results_verified`. It completed all 54 configurations with exit code zero.
+[verify_results.py](verify_results.py) compares the selected terms, coefficients and fitted values for each model. The maximum absolute differences were zero for both coefficients and fitted values. The [comparison table](summary/repeat_comparison.csv) reports the results by fit.
 
-`verify_results.py` compares both executions, including selected terms,
-coefficients and fitted values. Maximum numerical differences were zero.
-An exhaustive assignment check, separate from the summarizer's dynamic
-programming algorithm, verifies the 162 run-by-tolerance event matches,
-one-to-one constraints and minimum total date distance. Results are in
-`summary/independent_qa.json` and `summary/repeat_comparison.csv`.
+The same script checks all 162 combinations of model and date tolerance by exhaustive assignment. The number of pairs and their minimum total date difference agree with the dynamic programming algorithm in [summarize_models.py](summarize_models.py). The [verification summary](summary/independent_qa.json) reports both checks.
 
-The second model execution is a technical verification of the same settings
-and seed, not an additional sensitivity design or a best-run selection.
-Per-model logs, warnings, metadata, coefficients and R session information
-are retained. Duplicate top-level console logs are omitted from this package.
-
-The policy-matching input check initially found a discrepancy between the
-historical 119-row table and uniform ETS eligibility. The discrepancy was the
-Jiangsu 2015 record; the score was not changed. Both the historical denominator
-comparison and the 118-row operating-eligibility comparison remain available.
-This investigation is described in `../03_matching/DESIGN.md` and
-`../03_matching/jiangsu_ETS_scope.md`.
+The [input checksums](summary/input_manifest.json) cover the regional panels, province order and original estimates used for comparison. The two executions represent the same 54 model configurations.

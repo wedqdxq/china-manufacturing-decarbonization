@@ -1,5 +1,5 @@
 {
-  "scope": "New descriptive SI summaries and nine policy-frequency/stringency panels only; not full classification, scoring or causal effect estimation.",
+  "scope": "Policy frequency and stringency by province and instrument, Supplementary Tables 10–11 and Supplementary Figure 1.",
   "python": "3.12.14",
   "versions": {
     "numpy": "2.3.5",

@@ -1,8 +1,4 @@
-"""Independent numerical QA, without refitting any model.
-
-Checks retained-pair cardinalities against unrestricted exhaustive matching;
-checks a separately completed full execution against the initial batch.
-"""
+"""Verify break assignments by exhaustive search and compare two sets of model estimates."""
 from pathlib import Path
 import csv,json,math
 from functools import lru_cache
@@ -25,7 +21,7 @@ for run in validruns:
         for prov in set(r['province'] for r in bb):
             b=tuple(int(r['break_year']) for r in bb if r['province']==prov)
             a=tuple(int(r['break_year']) for r in aa if r['province']==prov)
-            # Exhaustive non-monotone assignment; does not reuse the sorted DP.
+            # Check all feasible assignments without imposing date order.
             @lru_cache(None)
             def brute(i,used):
                 if i==len(b):return (0,0)
@@ -45,7 +41,7 @@ for run in validruns:
 repeat=[]
 for run in validruns:
     dest=ROOT/'results_verified'/run['run_id'];first=ROOT/'results'/run['run_id']
-    if not (dest/'metadata.csv').exists():raise RuntimeError('Full rerun still incomplete: '+run['run_id'])
+    if not (dest/'metadata.csv').exists():raise RuntimeError('Missing repeat fit for model '+run['run_id'])
     meta=read(dest/'metadata.csv')[0];assert meta['status']=='success'
     assert meta['formula']==run['formula']
     out=dict(run_id=run['run_id'],status=meta['status'])

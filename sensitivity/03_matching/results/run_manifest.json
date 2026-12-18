@@ -1,9 +1,9 @@
 {
   "python": "3.12.14",
-  "implementation": "standard library; deterministic; no random sampling",
+  "implementation": "Deterministic matching with the Python standard library",
   "design": "DESIGN.md",
   "window_sign": "policy year minus break year, inclusive",
-  "scope": "new matching sensitivity conditional on frozen detected breaks and frozen policy scores; not new causal estimates",
+  "scope": "Five timing windows and two eligibility scenarios with fixed break dates and policy scores.",
   "input_sha256": {
     "breaks.csv": "64c66e49e7373dbbb0dfd5268af5a78694029bdf48c8443ad665b07576ced5e3",
     "ets_eligibility.csv": "b3df007d49ef97f2c1767001b09a5d22de02a2fce4328d05341b06805d0ae405",
@@ -11,9 +11,9 @@
     "historical.csv": "f2f723fb1204fac9e0e540902755c324bdeea42f306909c06c0d2d0cfa57e5a7"
   },
   "code_sha256": {
-    "run_matching_sensitivity.py": "82575ad7a539dbba0e25d6f003c798f0fb61ffd24b08fb189ba5cea72a4a7675",
-    "matching_core.py": "5cc5a7d02969c6d58ec107b4f70c79fddbf239217da43628107eab02d4f1ac9e",
-    "DESIGN.md": "743b18ef0413a5c9a0c21d6f26d6d5d81d0578e54c9b9945b74c4fd1a7e65ffd"
+    "run_matching_sensitivity.py": "f755cbb27525a6524e8420802f664d756eca1589d1defa84556fd897e0fd8d51",
+    "matching_core.py": "33cf4a6eb7e097032b443d5aecc544f70ae95a4d0e9be35325640c237fb34090",
+    "DESIGN.md": "6ef7f8888dba9e90c60559b8a439d98d5c84aad1296f5a6027edbc643cec9b71"
   },
   "output_sha256": {
     "scenario_summary.csv": "4867d32c5dced3e0c5891ae460871c1db6c869672f68d8768702e11d0a7372cb",
@@ -21,7 +21,7 @@
     "allocated_events.csv": "2f73ad39c202cb4a62cfd9f9ba82a1099fd1e1ec219986b858ff90ca3a4af297",
     "tool_allocation_summary.csv": "734e834f83a61dd3ca4415bbc6bb477b7c69427dacf77ffa77c2fa1754606377",
     "cooccurrence_pairs.csv": "ac89d35842328c1371599c856e2e8567ff83ea63318b4eedbb106ce1e73c4931",
-    "candidate_decisions.csv": "8eb69b3d1e19114695b74dde355ca7a499edb068c0d69aa938b6f91a21a5b967",
+    "candidate_decisions.csv": "a21b6788006c44fa7feb9ef59afbeb2689ea073e5d4acdd52cde527ae631b3e6",
     "historical_denominator_comparison.csv": "ed124de21744a7859c5372d8fd58715139ef055ef181b8407f38321c175bac86",
     "ETS_scope_comparison.csv": "d01aa751111bcfbce0e96e72429e0e75d58d51d1cdd2ba90e2c926f569668470"
   },
@@ -29,7 +29,7 @@
     "frozen_events": 1004,
     "frozen_breaks": 24,
     "baseline_membership_equals_historical": false,
-    "baseline_scope_difference": "Jiangsu 2015 ETS matched to 2017 break excluded by the uniform operational ETS scope criterion; historical row unchanged",
+    "baseline_scope_difference": "The operating-scheme criterion excludes the Jiangsu 2015 reporting measure linked to the 2017 break.",
     "baseline_rows": 118,
     "baseline_breaks": 22,
     "all_nested_windows_pass": true,
@@ -38,6 +38,6 @@
     "historical_denominator_changed_rows": 22,
     "historical_denominator_max_change_pp": 5.467247725264498,
     "all_ETS_candidate_years_adjudicated": true,
-    "eligibility_status_IM2017": "unresolved, bracketed by E0/E1; score unchanged"
+    "eligibility_status_IM2017": "Eligibility uncertain. E0 excludes the event and E1 retains its recorded score."
   }
 }

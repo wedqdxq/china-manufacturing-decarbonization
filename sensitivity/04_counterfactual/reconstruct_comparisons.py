@@ -1,9 +1,7 @@
-"""Compare three conditional fitted-component paths; no model is re-estimated.
+"""Compare fitted paths after removing individual or cumulative negative steps.
 
-Run from any directory: python reconstruct_comparisons.py
-Inputs are the copied, locked model exports in inputs/. The event-specific
-calculation follows Science v4 (10.5281/zenodo.12773811), functions.R line 207.
-This independently written script does not copy the upstream R implementation.
+The event-specific calculation follows Stechemesser et al. (2024), functions.R,
+version 4 (https://doi.org/10.5281/zenodo.12773811).
 """
 from pathlib import Path
 import csv, json, math, hashlib
@@ -68,7 +66,7 @@ different=[r for r in comparison if r['legacy_visible'] and abs(r['permanent_cum
 summary=dict(events=len(steps),provinces=len({s['province'] for s in steps}),event_path_rows=len(paths),multiple_break_provinces=multis,
              historical_vs_permanent_visible_differences=[dict(province=r['province'],year=r['year']) for r in different],
              invariants='All 24 event-specific paths equal fitted minus the selected coefficient after onset, and fitted in the pre-break joining year.',
-             interpretation='These are different conditional model comparisons, not interchangeable robustness tests or no-policy causal estimates.',
+             interpretation='Each path removes selected negative steps while holding the other fitted terms fixed. The paths do not estimate the causal effect of policy removal.',
              upstream='https://zenodo.org/records/12773811',
              source_sha256={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in I.glob('*.csv')})
 (O/'summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding='utf-8');print(json.dumps(summary,ensure_ascii=False))
